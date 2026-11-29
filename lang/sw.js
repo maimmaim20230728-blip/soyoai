@@ -239,12 +239,18 @@ export default {
    "Asante nawe kwa kuzungumza nami. Wimbi la maumivu linaweza kurudi tena. Likirudi, tafadhali kumbuka «{open}» hapa chini. Ili kurudi kwenye mada nyingine, gusa «{back}».",
    "Nafurahi kama unajisikia umepata nafuu kidogo. Hisia zinaweza kubadilika tena. Weka akilini «{open}» na «{soudan}» hapa chini kama mahali pa kwenda wakati huo."
   ],
+  "turned": [
+   "Nafurahi kwamba umesema hivyo. Asante kwa kuniambia. Hisia zinaweza kubadilika tena. Zikibadilika, kumbuka «{open}» hapa chini.",
+   "Nafurahi kwamba umeamua hivyo. Soyogi inakuthamini, wewe uliyevumilia hadi leo. Mawimbi ya maumivu yanaweza kurudi. Yakirudi, usibebe peke yako, na ukumbuke «{open}» na «{soudan}» hapa chini.",
+   "Asante kwa kuniambia. Soyogi inafurahi kusikia hivyo. Hata kama baadaye hisia zako zitabadilika tena, si kosa lako. Ikiwa itakuwa ngumu tena, unaweza kuandika hapa wakati wowote. Ukitaka kuzungumza kuhusu jambo lingine, gusa «{back}» hapa chini."
+  ],
   "notHeard": [
    "Samahani kwa kuwa ninaweza kutoa maneno yaliyopangwa tu. Katika mazungumzo haya, ili AI isiandike maneno yanayoweza kukuumiza, unapata maneno ambayo Soyogi iliandika mapema. Hii haimaanishi kwamba hisia zako zinachukuliwa kuwa jambo dogo. Ukitaka mazungumzo halisi na mtu, gusa «{open}» hapa chini ili kuona simu za msaada.",
    "Samahani kama hili halionekani kutosha. Maneno ninayoweza kutoa hapa ni machache. Wanaoweza kukusikiliza na kukujibu papo hapo ni watu walio kwenye simu za msaada. Unaweza kuchagua kupitia «{open}» au «{soudan}» hapa chini.",
    "Ni maumivu kuhisi kwamba hakuna anayeelewa. Ninachoweza kutoa hapa ni maneno ambayo Soyogi iliyaandaa mapema tu. Hata hivyo, si kosa lako. Ukitaka kuzungumza na mtu, gusa «{open}» hapa chini.",
    "Kama una hasira, hiyo pia ni hisia muhimu. Unaweza kuiandika hapa kama ilivyo. Ukitaka kuhamia jambo lingine, gusa «{back}» hapa chini ili kurudi kuzungumza na AI.",
-   "Ninasikiliza. Lakini ninachoweza kujibu hapa ni maneno ambayo Soyogi iliyaandika mapema tu. Ukitaka kuzungumza na AI, gusa «{back}» hapa chini, au andika «Nataka kuzungumza na AI»."
+   "Ninasikiliza. Lakini ninachoweza kujibu hapa ni maneno ambayo Soyogi iliyaandika mapema tu. Ukitaka kuzungumza na AI, gusa «{back}» hapa chini, au andika «Nataka kuzungumza na AI».",
+   "Samahani, sikuweza kupata maneno yanayofaa. Ninasikia kwamba unataka kueleweka. Sichukulii maumivu yako kuwa jambo dogo. Na si kosa lako."
   ],
   "cantCall": [
    "Ukipiga simu tena na tena na hakuna anayejibu, unajisikia mpweke zaidi. Hilo si kosa lako. Kila simu ya msaada ina saa zake za kazi. Unaweza kuona saa hizo chini ya «{open}» hapa chini. Subiri kidogo kisha jaribu kupiga tena.",
@@ -271,7 +277,6 @@ export default {
    "Usiku, watu wanaokuzunguka wamelala, na ni rahisi kujisikia mpweke. Baadhi ya simu za msaada zinafunguliwa hata saa hizi. Chini ya «{open}» hapa chini, unaweza kuona saa za kazi za kila simu."
   ],
   "general": [
-   "Samahani, sikuweza kupata maneno yanayofaa. Ninasikia kwamba unataka kueleweka. Sichukulii maumivu yako kuwa jambo dogo. Na si kosa lako.",
    "Ninakusikiliza. Maneno yako yanafika hapa. Huhitaji kuharakisha kupunguza hisia zenye maumivu. Sasa hivi huhitaji kuamua jambo lolote.",
    "Ukiweza, jaribu kuweka karibu nawe kitu kinachokupa faraja kidogo, kama kinywaji cha joto, sauti unayoipenda au blanketi laini. Kitu kidogo kinatosha.",
    "Nafurahi kwamba unaendelea kuniandikia hapa. Kuna simu za msaada ambapo mtu anaweza kusikiliza jinsi unavyohisi, kama ilivyo. Unaweza kuchagua moja kwenye «{open}» hapa chini.",
@@ -412,6 +417,25 @@ export default {
    "moyo umetulia",
    "umenisaidia",
    "nimepumua"
+  ],
+  "turned": [
+   "sitajiua",
+   "sitaki kufa tena",
+   "nitaishi",
+   "nimeamua kuishi",
+   "nataka kuishi",
+   "nitaendelea kuishi",
+   "sitakufa"
+  ],
+  "turnedNot": [
+   "lakini",
+   "sijui",
+   "siwezi",
+   "sitaki kuishi",
+   "je nisi",
+   "kwa nini",
+   "uongo",
+   "bado nataka kufa"
   ],
   "notHeard": [
    "roboti",

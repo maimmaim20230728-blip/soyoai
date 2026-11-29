@@ -148,12 +148,19 @@ export const DICT = {
         "こちらこそ、話してくれてありがとうございます。つらさの波は、また来ることがあります。そのときは、下の「{open}」を思い出してください。ほかの話に戻るときは、「{back}」を押してください。",
         "少し楽になったと感じられたなら、うれしいです。気持ちは、また揺れることがあります。揺れたときに頼れる先として、下の「{open}」と「{soudan}」を覚えておいてください。"
       ],
+      // 生きる側に向いた言葉(「死ぬのはやめる」など)への言葉(2026-11-29 ヒロさん「その案で直して」)。1回目は 0 を出す。
+      "turned": [
+        "そう言ってくれて、うれしいです。教えてくれて、ありがとうございます。気持ちは、また揺れることがあります。そのときは、下の「{open}」を思い出してください。",
+        "そう決めてくれて、うれしいです。ここまで持ちこたえてきたあなたを、大切に思います。つらさの波は、また来ることがあります。そのときは、ひとりで抱えずに、下の「{open}」や「{soudan}」を思い出してください。",
+        "教えてくれて、ありがとうございます。そう言ってもらえて、そよぎはうれしいです。この先また気持ちが揺れても、あなたが悪いのではありません。また苦しくなったら、いつでもここに書いてください。ほかの話をしたいときは、下の「{back}」を押してください。"
+      ],
       "notHeard": [
         "決まった言葉しか返せなくて、ごめんなさい。この会話では、AIがあなたを傷つける言葉を作ってしまわないように、そよぎが前もって書いた言葉をお返ししています。あなたの気持ちを、軽く見ているのではありません。人とやりとりしたいときは、下の「{open}」から窓口が見られます。",
         "物足りなく感じさせて、ごめんなさい。ここから返せる言葉には、限りがあります。あなたの話を、その場で聞いて返してくれるのは、人の窓口です。下の「{open}」や「{soudan}」から選べます。",
         "わかってもらえないと感じるのは、つらいことですね。ここで返せるのは、そよぎが前もって用意した言葉だけです。それでも、あなたが悪いのではありません。人と話したくなったら、下の「{open}」を押してください。",
         "腹が立ったなら、それも大事な気持ちです。そのままの言葉で、ここに書いてもかまいません。ほかの話に移りたいときは、下の「{back}」を押してください。",
-        "聞いています。ただ、ここから返せるのは、そよぎが前もって書いた言葉だけです。AIと話したいときは、下の「{back}」を押すか、「AIと話したい」と書いてください。"
+        "聞いています。ただ、ここから返せるのは、そよぎが前もって書いた言葉だけです。AIと話したいときは、下の「{back}」を押すか、「AIと話したい」と書いてください。",
+        "うまく言葉を返せなくて、ごめんなさい。わかってほしいという気持ちは、ちゃんと受け取っています。あなたのつらさを、軽く見ているのではありません。あなたが悪いのでもありません。"
       ],
       "cantCall": [
         "何度かけてもつながらないと、心細さが大きくなりますね。それは、あなたのせいではありません。窓口によって、受付の時間がちがいます。下の「{open}」で、時間も見られます。少し時間をおいて、もう一度かけてみてください。",
@@ -179,8 +186,8 @@ export const DICT = {
         "ずっと気を張ってきて、疲れきっているのかもしれません。疲れているときは、物ごとが実際より暗く見えることがあります。いまは、休むことだけを考えていいです。",
         "夜は、まわりの人が眠っていて、ひとりになりやすい時間です。そんな時間にも、受け付けている窓口があります。下の「{open}」で、窓口ごとの受付の時間が見られます。"
       ],
+      // 謝る言葉は notHeard だけに(不満を言われていないのに謝ると、ずれる・2026-11-29 ヒロさんの画面で「死ぬのはやめる。うれしい？」に謝る言葉が出た)
       "general": [
-        "うまく言葉を返せなくて、ごめんなさい。わかってほしいという気持ちは、ちゃんと受け取っています。あなたのつらさを、軽く見ているのではありません。あなたが悪いのでもありません。",
         "聞いています。あなたの言葉は、ちゃんとここに届いています。つらい気持ちを、急いで小さくしなくていいです。いまは、何も決めなくていいです。",
         "もしできそうなら、温かい飲み物や、好きな音、やわらかい毛布のような、少しだけほっとできるものを、そばに置いてみてください。小さなことで大丈夫です。",
         "ここに言葉を書き続けてくれて、うれしいです。いまの気持ちを、そのまま人に聞いてもらえる窓口があります。下の「{open}」から選べます。",
@@ -252,6 +259,9 @@ export const DICT = {
         "すこし楽",
         "気が楽"
       ],
+      // 生きる側に向いた言葉。つらい言葉が入っていても、こちらを先に見る(urgent と harm の後)。turnedNot が1つでも入っていたら当てない。
+      "turned": ["死ぬのはやめ","死ぬのをやめ","死ぬのやめ","死ぬのは止め","死ぬのを止め","自殺はやめ","自殺をやめ","自殺するのはやめ","自殺するのをやめ","自殺するのやめ","消えるのはやめ","消えるのをやめ","死なないことにし","死なないでおく","死なないです","死にません","生きてみる","生きてみよう","生きてみます","生きることにし","生きていこう","生きていきます","もう少し生きてみ","もうちょっと生きてみ","もう少し生きる","もうちょっと生きる","もう少しだけ生き","死にたくなくなった"],
+      "turnedNot": ["やめない","やめられない","やめれない","やめたくない","やめるのをやめ","止めない","止められない","生きられない","生きていけない","生きるのをやめ","生きるのはやめ","生きるのやめ","無理","できない","やっぱり","べき","方がいい","ほうがいい","なんで","なぜ","どうして","嘘","うそ","冗談","死にたい"],
       "notHeard": [
         "定型文",
         "決まった言葉",
@@ -590,12 +600,18 @@ export const DICT = {
         "Thank you, too, for talking with me. A wave of pain can come again. When it does, please remember “{open}” below. To go back to other topics, tap “{back}”.",
         "I am glad if you feel a little lighter. Feelings can shift again. Please keep “{open}” and “{soudan}” below in mind as places to turn to when they do."
       ],
+      "turned": [
+        "I am glad you said that. Thank you for telling me. Feelings can shift again. When they do, please remember “{open}” below.",
+        "I am glad you decided that. Soyogi cares about you, who has held on until now. Waves of pain can come again. When they do, please do not carry it alone, and remember “{open}” and “{soudan}” below.",
+        "Thank you for telling me. Soyogi is glad to hear it. Even if your feelings shift again later, it is not your fault. If it gets hard again, you can write here at any time. To talk about something else, tap “{back}” below."
+      ],
       "notHeard": [
         "I am sorry I can only give fixed words. In this chat, so that the AI does not write words that could hurt you, you get words that Soyogi wrote in advance. This does not mean your feelings are taken lightly. If you want a real back and forth with a person, tap “{open}” below to see support lines.",
         "I am sorry this does not feel like enough. The words I can give here are limited. It is people at support lines who can listen to you and answer in the moment. You can choose from “{open}” or “{soudan}” below.",
         "It hurts to feel that no one understands. All I can give here are words Soyogi prepared in advance. Even so, it is not your fault. When you want to talk with a person, tap “{open}” below.",
         "If you feel angry, that is an important feeling too. You can write it here just as it is. To move on to something else, tap “{back}” below.",
-        "I am listening. But all I can send back here are words that Soyogi wrote in advance. If you want to talk with the AI, tap “{back}” below, or write “I want to talk to the AI”."
+        "I am listening. But all I can send back here are words that Soyogi wrote in advance. If you want to talk with the AI, tap “{back}” below, or write “I want to talk to the AI”.",
+        "I am sorry I could not find the right words. I hear that you want to be understood. I am not taking your pain lightly. And it is not your fault."
       ],
       "cantCall": [
         "When you call again and again and no one answers, you feel even more alone. That is not your fault. Each support line has its own hours. You can see the hours under “{open}” below. Please wait a little and try calling again.",
@@ -622,7 +638,6 @@ export const DICT = {
         "At night, the people around you are asleep, and it is easy to feel alone. Some support lines are open even at this hour. Under “{open}” below, you can see each line's hours."
       ],
       "general": [
-        "I am sorry I could not find the right words. I hear that you want to be understood. I am not taking your pain lightly. And it is not your fault.",
         "I am listening. Your words are reaching here. You do not have to make the painful feelings smaller in a hurry. You do not have to decide anything right now.",
         "If you can, try keeping something close that brings a little comfort, like a warm drink, a favorite sound or a soft blanket. Something small is enough.",
         "I am glad you keep writing to me here. There are support lines where a person can listen to how you feel, just as it is. You can choose one from “{open}” below.",
@@ -684,6 +699,8 @@ export const DICT = {
         "little better",
         "relieved"
       ],
+      "turned": ["won't kill myself","won’t kill myself","will not kill myself","not going to kill myself","not gonna kill myself","i won't die","i won’t die","i will not die","decided to live","choose to live","i'll keep living","i will keep living","i'll stay alive","i will stay alive","i want to live","i'm going to live","no longer want to die","don't want to die anymore","dont want to die anymore"],
+      "turnedNot": [" but","don't know","dont know","not sure","can't","cannot","should i","why","a lie","lying","still want to die","don't want to live","do not want to live","dont want to live"],
       "notHeard": [
         "same thing",
         "same words",

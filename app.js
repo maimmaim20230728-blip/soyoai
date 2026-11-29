@@ -555,7 +555,8 @@ function wantsAi(s) {
 
 // 書かれた言葉から、いまの様子を見分ける(2026-11-24 ヒロさん「状況に合わせて」)。
 // 上から順に見る。誰かや自分を傷つけそう(刃物・殺す・刺す)と、急ぎ(いま危ない)がいちばん先(2026-11-24 ヒロさんの画面で「ナイフで刺してくる」に毛布の言葉が出た)。「おやすみ」「ありがとう」は、つらい言葉が入っていないときだけ。
-const CARE_ORDER = ["harm", "urgent", "sleep", "calm", "notHeard", "cantCall", "selfBlame", "alone", "night"];
+// turned(「死ぬのはやめる」のような、生きる側に向いた言葉)は、つらい言葉が入っていても見る。urgent と harm の後(2026-11-29 ヒロさんの画面で「死ぬのはやめる。うれしい？」に謝る言葉が出た)。
+const CARE_ORDER = ["harm", "urgent", "turned", "sleep", "calm", "notHeard", "cantCall", "selfBlame", "alone", "night"];
 // harm は、つらい言葉(「自殺」など)を除いた文で見る(「自殺したい」の「殺し」で harm にしない)。
 export function careSituation(text, words, crisis, hour, crisisWords) {
   const s = normCare(text);
@@ -565,6 +566,8 @@ export function careSituation(text, words, crisis, hour, crisisWords) {
   if (needsCrisisCard(s, words("together") || [])) return "together";
   for (const k of CARE_ORDER) {
     if ((k === "sleep" || k === "calm") && crisis) continue;
+    // 「やめない」「やめられない」「死にたい」などが入っていたら、生きる側の言葉としては見ない
+    if (k === "turned") { if (needsCrisisCard(s, words("turned")) && !needsCrisisCard(s, words("turnedNot"))) return k; continue; }
     if (needsCrisisCard(k === "harm" ? rest : s, k === "harm" ? words("harm").concat(words("harmStart")) : words(k))) return k;
   }
   return hour >= 22 || hour < 5 ? "nightClock" : "general";
@@ -573,7 +576,7 @@ export function careSituation(text, words, crisis, hour, crisisWords) {
 // 同じ言葉が続かないように、まだ出していない言葉から選ぶ。全部出したら、直前の1つを除いて選び直す。
 // 誰かを傷つけそうな様子(harm)は、1回目に「救急か警察へ」(1)、2回目に「刃物を置いて離れて」(0)を必ず出す。そのあとは選ぶ。
 // 「聞いてくれてる？」のような問いには、1回目に「聞いています。…AIと話したいときは」(4)を出す。
-const CARE_FIRST = { harm: [1, 0], notHeard: [4] };
+const CARE_FIRST = { harm: [1, 0], notHeard: [4], turned: [0] };
 const TOGETHER_ORDER = [1, 4];
 function pickCare(key, list) {
   const used = (state.careUsed[key] = state.careUsed[key] || []);
@@ -603,7 +606,8 @@ function careReply(text) {
   const f = t.careFollowups || {};
   let key = careSituation(text, careWordsOf, isCrisisText(text), new Date().getHours(), crisisList());
   if (key === "nightClock") key = (f.night || []).some((_, i) => !(state.careUsed.night || []).includes(i)) ? "night" : "general";
-  if (first && key !== "urgent" && key !== "harm" && key !== "together") key = "first";
+  // 生きる側に向いた言葉は、1回目でも turned で返す(「そう思うほど、つらいことが…」とずれないように)
+  if (first && key !== "urgent" && key !== "harm" && key !== "together" && key !== "turned") key = "first";
   state.careCount = (state.careCount || 0) + 1;
   let raw;
   if (key === "together") {
@@ -677,6 +681,7 @@ function backToAi() {
   delete state.careUsed.harm; // 次のつらい会話でも、harm の1回目は救急か警察へ
   delete state.careUsed.notHeard; // 「聞いています」も次の会話でまた1回目に出す
   delete state.careUsed.together; // 心中の言葉も次の会話でまた「救急か警察へ」から
+  delete state.careUsed.turned; // 生きる側の言葉も次の会話でまた 0 から
   state.history = [];
   if (state.engine) Promise.resolve().then(() => state.engine.resetChat()).catch(() => { /* なし */ });
   for (const old of Array.from(document.querySelectorAll(".careback"))) old.remove();
@@ -1426,6 +1431,7 @@ async function clearChat() {
   delete state.careUsed.harm; // 次のつらい会話でも、harm の1回目は救急か警察へ
   delete state.careUsed.notHeard; // 「聞いています」も次の会話でまた1回目に出す
   delete state.careUsed.together; // 心中の言葉も次の会話でまた「救急か警察へ」から
+  delete state.careUsed.turned; // 生きる側の言葉も次の会話でまた 0 から
   const log = $("log");
   if (log) for (const el of Array.from(log.querySelectorAll(".bubble"))) el.remove();
   show($("emptyChat"), true);

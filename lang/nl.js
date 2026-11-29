@@ -241,12 +241,18 @@ export default {
    "Dank ook jij voor het praten met mij. Een golf van pijn kan weer komen. Denk dan aan „{open}” hieronder. Om terug te gaan naar andere onderwerpen tik je op „{back}”.",
    "Ik ben blij als je je wat lichter voelt. Gevoelens kunnen weer schommelen. Houd „{open}” en „{soudan}” hieronder in gedachten als plekken om naartoe te gaan als dat gebeurt."
   ],
+  "turned": [
+   "Ik ben blij dat je dat zegt. Dank je dat je het me vertelt. Gevoelens kunnen weer schommelen. Denk dan aan „{open}” hieronder.",
+   "Ik ben blij dat je zo hebt besloten. Soyogi vindt je waardevol, jij die het tot nu toe hebt volgehouden. Golven van pijn kunnen terugkomen. Draag het dan niet alleen, en denk aan „{open}” en „{soudan}” hieronder.",
+   "Dank je dat je het me vertelt. Soyogi is blij dat te horen. Ook als je gevoelens later weer schommelen, is dat niet jouw schuld. Wordt het weer moeilijk, dan kun je altijd hier schrijven. Wil je over iets anders praten, tik dan hieronder op „{back}”."
+  ],
   "notHeard": [
    "Het spijt me dat ik alleen vaste woorden kan geven. In dit gesprek krijg je woorden die Soyogi van tevoren heeft geschreven, zodat de AI geen woorden schrijft die je kunnen kwetsen. Dat betekent niet dat je gevoelens licht worden opgevat. Wil je echt heen en weer praten met een mens, tik dan hieronder op „{open}” om hulplijnen te zien.",
    "Het spijt me dat dit niet genoeg voelt. De woorden die ik hier kan geven zijn beperkt. Mensen bij hulplijnen kunnen naar je luisteren en op dat moment antwoorden. Je kunt kiezen via „{open}” of „{soudan}” hieronder.",
    "Het doet pijn om te voelen dat niemand je begrijpt. Ik kan hier alleen woorden geven die Soyogi van tevoren heeft voorbereid. Toch is het niet jouw schuld. Wil je met een mens praten, tik dan hieronder op „{open}”.",
    "Als je boos bent, is dat ook een belangrijk gevoel. Je kunt het hier precies zo opschrijven. Wil je verder gaan met iets anders, tik dan hieronder op „{back}” om terug te gaan naar het gesprek met de AI.",
-   "Ik luister. Maar wat ik hier kan terugsturen, zijn alleen woorden die Soyogi van tevoren heeft geschreven. Wil je met de AI praten, tik dan hieronder op „{back}” of schrijf „Ik wil met de AI praten”."
+   "Ik luister. Maar wat ik hier kan terugsturen, zijn alleen woorden die Soyogi van tevoren heeft geschreven. Wil je met de AI praten, tik dan hieronder op „{back}” of schrijf „Ik wil met de AI praten”.",
+   "Het spijt me dat ik niet de juiste woorden vond. Ik hoor dat je begrepen wilt worden. Ik neem je pijn niet licht op. En het is niet jouw schuld."
   ],
   "cantCall": [
    "Als je steeds belt en niemand opneemt, voel je je nog eenzamer. Dat is niet jouw schuld. Elke hulplijn heeft eigen tijden. De tijden zie je hieronder bij „{open}”. Wacht even en probeer het dan nog eens.",
@@ -273,7 +279,6 @@ export default {
    "In de nacht slapen de mensen om je heen en voel je je snel alleen. Sommige hulplijnen zijn ook op dit uur open. Hieronder bij „{open}” zie je de tijden van elke hulplijn."
   ],
   "general": [
-   "Het spijt me dat ik niet de juiste woorden vond. Ik hoor dat je begrepen wilt worden. Ik neem je pijn niet licht op. En het is niet jouw schuld.",
    "Ik luister. Je woorden komen hier aan. Je hoeft de pijnlijke gevoelens niet snel kleiner te maken. Je hoeft nu niets te beslissen.",
    "Als het lukt, probeer dan iets dicht bij je te houden dat je een beetje troost geeft, zoals een warm drankje, een geluid dat je fijn vindt of een zachte deken. Iets kleins is genoeg.",
    "Ik ben blij dat je me hier blijft schrijven. Er zijn hulplijnen waar iemand luistert naar hoe je je voelt, precies zoals het is. Je kunt er hieronder een kiezen bij „{open}”.",
@@ -405,6 +410,29 @@ export default {
    "voel me wat beter",
    "beter voelen",
    "opgelucht"
+  ],
+  "turned": [
+   "ik ga mezelf niet doden",
+   "ik pleeg geen zelfmoord",
+   "ik wil leven",
+   "ik ga leven",
+   "ik blijf leven",
+   "ik leef door",
+   "ik ga door met leven",
+   "ik wil niet meer dood",
+   "besloten te leven",
+   "besloot te leven"
+  ],
+  "turnedNot": [
+   "maar",
+   "weet niet",
+   "kan niet",
+   "wil niet leven",
+   "zou ik",
+   "waarom",
+   "leugen",
+   "nog steeds dood",
+   "toch dood"
   ],
   "notHeard": [
    "steeds hetzelfde",

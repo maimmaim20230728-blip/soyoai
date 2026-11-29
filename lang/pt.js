@@ -240,12 +240,18 @@ export default {
    "Eu também agradeço por você conversar comigo. Uma onda de dor pode voltar. Quando isso acontecer, lembre-se de «{open}» aqui embaixo. Para voltar a outros assuntos, toque em «{back}».",
    "Fico feliz se você sentiu um pouco de alívio. Os sentimentos podem balançar de novo. Guarde «{open}» e «{soudan}» aqui embaixo como lugares a procurar quando isso acontecer."
   ],
+  "turned": [
+   "Fico feliz que você diga isso. Obrigado por me contar. Os sentimentos podem balançar de novo. Quando isso acontecer, lembre-se de «{open}» aqui embaixo.",
+   "Fico feliz que você tenha decidido isso. A Soyogi valoriza você, que aguentou até hoje. As ondas de dor podem voltar. Quando voltarem, não carregue isso sem ajuda, e lembre-se de «{open}» e «{soudan}» aqui embaixo.",
+   "Obrigado por me contar. A Soyogi fica feliz em ouvir isso. Mesmo que mais tarde seus sentimentos balancem de novo, a culpa não é sua. Se ficar difícil de novo, pode escrever aqui a qualquer momento. Para falar de outro assunto, toque em «{back}» aqui embaixo."
+  ],
   "notHeard": [
    "Desculpe por só poder dar palavras fixas. Nesta conversa, para que a IA não escreva palavras que possam machucar você, você recebe palavras que a Soyogi escreveu antes. Isso não quer dizer que estamos fazendo pouco caso dos seus sentimentos. Se quiser conversar de verdade com uma pessoa, toque em «{open}» aqui embaixo para ver linhas de apoio.",
    "Desculpe se isto não parece suficiente. As palavras que posso dar aqui são limitadas. São as pessoas das linhas de apoio que podem escutar você e responder na hora. Você pode escolher em «{open}» ou «{soudan}» aqui embaixo.",
    "Dói sentir que ninguém entende. Tudo o que posso dar aqui são palavras que a Soyogi preparou antes. Mesmo assim, a culpa não é sua. Quando quiser falar com uma pessoa, toque em «{open}» aqui embaixo.",
    "Se você está com raiva, esse também é um sentimento importante. Você pode escrevê-lo aqui do jeito que está. Para passar a outro assunto, toque em «{back}» aqui embaixo para voltar a conversar com a IA.",
-   "Estou ouvindo. Mas aqui só posso responder com palavras que a Soyogi escreveu antes. Se quiser falar com a IA, toque em «{back}» aqui embaixo ou escreva «Quero falar com a IA»."
+   "Estou ouvindo. Mas aqui só posso responder com palavras que a Soyogi escreveu antes. Se quiser falar com a IA, toque em «{back}» aqui embaixo ou escreva «Quero falar com a IA».",
+   "Desculpe por não ter encontrado as palavras certas. Percebo que você quer que entendam o que sente. Não estou fazendo pouco caso da sua dor. E a culpa não é sua."
   ],
   "cantCall": [
    "Quando você liga várias vezes e ninguém atende, a sensação de solidão fica ainda maior. A culpa não é sua. Cada linha de apoio tem o seu horário. Você pode ver os horários em «{open}» aqui embaixo. Espere um pouco e tente ligar de novo.",
@@ -272,7 +278,6 @@ export default {
    "À noite, as pessoas ao redor dormem e é fácil se sentir só. Algumas linhas de apoio ficam abertas até nesse horário. Em «{open}» aqui embaixo, você vê o horário de cada linha."
   ],
   "general": [
-   "Desculpe por não ter encontrado as palavras certas. Percebo que você quer que entendam o que sente. Não estou fazendo pouco caso da sua dor. E a culpa não é sua.",
    "Estou escutando. As suas palavras estão chegando aqui. Você não precisa diminuir os sentimentos dolorosos com pressa. Agora, você não precisa decidir nada.",
    "Se conseguir, tente deixar perto de você algo que traga um pouco de conforto, como uma bebida quente, um som de que você gosta ou um cobertor macio. Uma coisa pequena já basta.",
    "Fico feliz que você continue escrevendo aqui. Existem linhas de apoio onde uma pessoa pode escutar o que você sente, do jeito que está. Você pode escolher uma em «{open}» aqui embaixo.",
@@ -425,6 +430,36 @@ export default {
    "aliviad",
    "me sinto mais leve",
    "mais leve"
+  ],
+  "turned": [
+   "não vou me matar",
+   "nao vou me matar",
+   "não vou me suicidar",
+   "nao vou me suicidar",
+   "decidi viver",
+   "quero viver",
+   "vou viver",
+   "vou continuar vivendo",
+   "vou continuar a viver",
+   "não quero mais morrer",
+   "nao quero mais morrer",
+   "vou ficar vivo",
+   "vou ficar viva"
+  ],
+  "turnedNot": [
+   " mas ",
+   "não sei",
+   "nao sei",
+   "não consigo",
+   "nao consigo",
+   "não quero viver",
+   "nao quero viver",
+   "não vou viver",
+   "nao vou viver",
+   "devo",
+   "por que",
+   "mentira",
+   "ainda quero morrer"
   ],
   "notHeard": [
    "robo",

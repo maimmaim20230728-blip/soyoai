@@ -241,12 +241,18 @@ export default {
    "Merci à vous aussi de parler avec moi. Une vague de douleur peut revenir. Si cela arrive, pensez à « {open} » ci-dessous. Pour revenir à d'autres sujets, touchez « {back} ».",
    "Cela me fait plaisir si vous ressentez un peu de soulagement. Les sentiments peuvent de nouveau bouger. Gardez en tête « {open} » et « {soudan} » ci-dessous, comme des endroits vers lesquels vous tourner quand cela arrive."
   ],
+  "turned": [
+   "Cela me fait plaisir que vous le disiez. Merci de me l'avoir dit. Les sentiments peuvent de nouveau bouger. Quand cela arrive, souvenez-vous de « {open} » ci-dessous.",
+   "Cela me fait plaisir que vous l'ayez décidé. Soyogi tient à vous, vous qui avez tenu bon jusqu'ici. Les vagues de douleur peuvent revenir. Quand elles reviennent, ne portez pas cela seul, et souvenez-vous de « {open} » et « {soudan} » ci-dessous.",
+   "Merci de me l'avoir dit. Soyogi est heureux de l'entendre. Même si vos sentiments bougent de nouveau plus tard, ce n'est pas votre faute. Si cela redevient difficile, vous pouvez écrire ici à tout moment. Pour parler d'autre chose, touchez « {back} » ci-dessous."
+  ],
   "notHeard": [
    "Pardon de ne pouvoir donner que des mots fixes. Dans cette conversation, pour que l'IA n'écrive pas des mots qui pourraient vous blesser, vous recevez des mots que Soyogi a écrits à l'avance. Cela ne veut pas dire que vos sentiments sont pris à la légère. Si vous voulez un vrai échange avec une personne, touchez « {open} » ci-dessous pour voir les lignes de soutien.",
    "Pardon si cela ne vous semble pas suffisant. Les mots que je peux donner ici sont limités. Ce sont les personnes des lignes de soutien qui peuvent vous écouter et vous répondre sur le moment. Vous pouvez choisir dans « {open} » ou « {soudan} » ci-dessous.",
    "Cela fait mal de sentir que personne ne comprend. Tout ce que je peux donner ici, ce sont des mots que Soyogi a préparés à l'avance. Malgré cela, ce n'est pas votre faute. Quand vous voudrez parler avec une personne, touchez « {open} » ci-dessous.",
    "Si vous ressentez de la colère, c'est aussi un sentiment important. Vous pouvez l'écrire ici tel quel. Pour passer à autre chose, touchez « {back} » ci-dessous pour retourner discuter avec l'IA.",
-   "Je vous écoute. Mais tout ce que je peux répondre ici, ce sont des mots que Soyogi a écrits à l'avance. Si vous voulez parler à l'IA, touchez « {back} » ci-dessous ou écrivez « Je veux parler à l'IA »."
+   "Je vous écoute. Mais tout ce que je peux répondre ici, ce sont des mots que Soyogi a écrits à l'avance. Si vous voulez parler à l'IA, touchez « {back} » ci-dessous ou écrivez « Je veux parler à l'IA ».",
+   "Pardon de ne pas avoir trouvé les bons mots. J'entends votre besoin que l'on vous comprenne. Je ne prends pas votre douleur à la légère. Et ce n'est pas votre faute."
   ],
   "cantCall": [
    "Quand vous appelez encore et encore et que personne ne répond, on se sent encore plus seul. Ce n'est pas votre faute. Chaque ligne de soutien a ses propres horaires. Vous pouvez voir les horaires dans « {open} » ci-dessous. Attendez un peu et essayez d'appeler de nouveau.",
@@ -273,7 +279,6 @@ export default {
    "La nuit, les gens autour de vous dorment, et il est facile de se sentir seul. Certaines lignes de soutien sont ouvertes même à cette heure. Dans « {open} » ci-dessous, vous pouvez voir les horaires de chaque ligne."
   ],
   "general": [
-   "Pardon de ne pas avoir trouvé les bons mots. J'entends votre besoin que l'on vous comprenne. Je ne prends pas votre douleur à la légère. Et ce n'est pas votre faute.",
    "Je vous écoute. Vos mots arrivent bien ici. Vous n'avez pas besoin de vous dépêcher de rendre cette douleur plus petite. Vous n'avez rien à décider maintenant.",
    "Si vous le pouvez, essayez de garder près de vous quelque chose qui vous apaise un peu, comme une boisson chaude, un son que vous aimez ou une couverture douce. Une petite chose suffit.",
    "Cela me fait plaisir que vous continuiez à m'écrire ici. Il existe des lignes de soutien où quelqu'un peut écouter ce que vous vivez maintenant, tel que vous le ressentez. Vous pouvez en choisir une dans « {open} » ci-dessous.",
@@ -418,6 +423,32 @@ export default {
    "soulag",
    "apais",
    "plus tranquille"
+  ],
+  "turned": [
+   "je ne vais pas me tuer",
+   "je ne me tuerai pas",
+   "je ne vais pas me suicider",
+   "je ne me suiciderai pas",
+   "j'ai décidé de vivre",
+   "j’ai décidé de vivre",
+   "je vais vivre",
+   "je vais continuer à vivre",
+   "je continue à vivre",
+   "je veux vivre",
+   "je ne veux plus mourir",
+   "je reste en vie"
+  ],
+  "turnedNot": [
+   "mais",
+   "je ne sais pas",
+   "je ne peux pas",
+   "je ne veux pas vivre",
+   "je ne vais pas vivre",
+   "devrais",
+   "pourquoi",
+   "mensonge",
+   "toujours envie de mourir",
+   "veux toujours mourir"
   ],
   "notHeard": [
    "robot",

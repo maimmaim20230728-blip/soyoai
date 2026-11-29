@@ -241,12 +241,18 @@ export default {
    "Danke auch dir, dass du mit mir sprichst. Eine Welle von Schmerz kann wiederkommen. Denk dann bitte an „{open}“ unten. Um zu anderen Themen zurückzukehren, tippe auf „{back}“.",
    "Ich freue mich, wenn du dich ein wenig leichter fühlst. Gefühle können wieder schwanken. Behalte bitte „{open}“ und „{soudan}“ unten im Kopf, als Orte, an die du dich dann wenden kannst."
   ],
+  "turned": [
+   "Ich freue mich, dass du das sagst. Danke, dass du es mir erzählst. Gefühle können wieder schwanken. Wenn das passiert, denk bitte an „{open}“ unten.",
+   "Ich freue mich, dass du dich so entschieden hast. Soyogi schätzt dich, weil du bis heute durchgehalten hast. Wellen von Schmerz können wiederkommen. Wenn sie kommen, trag das bitte nicht allein und denk an „{open}“ und „{soudan}“ unten.",
+   "Danke, dass du es mir erzählst. Soyogi freut sich, das zu hören. Auch wenn deine Gefühle später wieder schwanken, ist das nicht deine Schuld. Wenn es wieder schwer wird, kannst du jederzeit hier schreiben. Wenn du über etwas anderes sprechen möchtest, tippe unten auf „{back}“."
+  ],
   "notHeard": [
    "Es tut mir leid, dass ich nur feste Worte geben kann. In diesem Chat bekommst du Worte, die Soyogi vorher geschrieben hat, damit die KI keine Worte schreibt, die dich verletzen könnten. Das heißt nicht, dass deine Gefühle auf die leichte Schulter genommen werden. Wenn du ein echtes Hin und Her mit einem Menschen möchtest, tippe unten auf „{open}“, um Hilfetelefone zu sehen.",
    "Es tut mir leid, dass dir das nicht genug ist. Die Worte, die ich hier geben kann, sind begrenzt. Menschen bei den Hilfetelefonen können dir zuhören und im Moment antworten. Du kannst unten unter „{open}“ oder „{soudan}“ auswählen.",
    "Es tut weh, zu fühlen, dass niemand einen versteht. Ich kann hier nur Worte geben, die Soyogi vorher vorbereitet hat. Trotzdem ist es nicht deine Schuld. Wenn du mit einem Menschen sprechen möchtest, tippe unten auf „{open}“.",
    "Wenn du wütend bist, ist das auch ein wichtiges Gefühl. Du kannst es hier genau so aufschreiben. Um zu etwas anderem zu wechseln, tippe unten auf „{back}“, um zurück zum Chat mit der KI zu gehen.",
-   "Ich höre zu. Aber zurückgeben kann ich hier nur Worte, die Soyogi vorher geschrieben hat. Wenn du mit der KI reden möchtest, tippe unten auf „{back}“ oder schreibe „Ich möchte mit der KI reden“."
+   "Ich höre zu. Aber zurückgeben kann ich hier nur Worte, die Soyogi vorher geschrieben hat. Wenn du mit der KI reden möchtest, tippe unten auf „{back}“ oder schreibe „Ich möchte mit der KI reden“.",
+   "Es tut mir leid, dass ich nicht die richtigen Worte gefunden habe. Dein Wunsch, verstanden zu werden, kommt bei mir an. Ich nehme deinen Schmerz nicht auf die leichte Schulter. Und es ist nicht deine Schuld."
   ],
   "cantCall": [
    "Wenn man immer wieder anruft und niemand abhebt, fühlt man sich noch einsamer. Das ist nicht deine Schuld. Jedes Hilfetelefon hat eigene Zeiten. Die Zeiten siehst du unten unter „{open}“. Bitte warte ein wenig und versuche es noch einmal.",
@@ -273,7 +279,6 @@ export default {
    "In der Nacht schlafen die Menschen um dich herum, und man fühlt sich leicht allein. Manche Hilfetelefone sind auch zu dieser Zeit geöffnet. Unter „{open}“ unten siehst du die Zeiten jedes Hilfetelefons."
   ],
   "general": [
-   "Es tut mir leid, dass ich nicht die richtigen Worte gefunden habe. Dein Wunsch, verstanden zu werden, kommt bei mir an. Ich nehme deinen Schmerz nicht auf die leichte Schulter. Und es ist nicht deine Schuld.",
    "Ich höre dir zu. Deine Worte kommen hier an. Du musst die schmerzhaften Gefühle nicht schnell kleiner machen. Du musst jetzt nichts entscheiden.",
    "Wenn es geht, leg dir etwas in die Nähe, das dir ein bisschen guttut. Zum Beispiel ein warmes Getränk, einen Klang, den du magst, oder eine weiche Decke. Etwas Kleines reicht.",
    "Ich bin froh, dass du mir hier weiter schreibst. Es gibt Hilfetelefone, bei denen dir ein Mensch zuhört, so wie es dir gerade geht. Du kannst unten unter „{open}“ eines auswählen.",
@@ -432,6 +437,32 @@ export default {
    "bisschen besser",
    "etwas besser",
    "erleichtert"
+  ],
+  "turned": [
+   "ich bringe mich nicht um",
+   "ich bring mich nicht um",
+   "ich werde mich nicht umbringen",
+   "ich töte mich nicht",
+   "ich will leben",
+   "ich werde leben",
+   "ich lebe weiter",
+   "ich will weiterleben",
+   "ich werde weiterleben",
+   "ich will nicht mehr sterben",
+   "entschieden zu leben",
+   "entscheide mich für das leben"
+  ],
+  "turnedNot": [
+   "aber",
+   "weiß nicht",
+   "weiss nicht",
+   "kann nicht",
+   "will nicht leben",
+   "sollte",
+   "warum",
+   "lüge",
+   "immer noch sterben",
+   "noch sterben"
   ],
   "notHeard": [
    "immer dasselbe",

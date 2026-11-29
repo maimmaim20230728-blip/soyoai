@@ -240,12 +240,18 @@ export default {
    "Saya juga berterima kasih sudah diajak bicara. Gelombang rasa sakit bisa datang lagi. Saat itu terjadi, tolong ingat «{open}» di bawah. Untuk kembali ke topik lain, ketuk «{back}».",
    "Saya senang jika Anda merasa sedikit lebih ringan. Perasaan bisa bergejolak lagi. Ingatlah «{open}» dan «{soudan}» di bawah sebagai tempat yang bisa Anda tuju saat itu."
   ],
+  "turned": [
+   "Saya senang Anda mengatakan itu. Terima kasih sudah memberi tahu saya. Perasaan bisa bergejolak lagi. Saat itu terjadi, ingatlah «{open}» di bawah.",
+   "Saya senang Anda memutuskan begitu. Soyogi menghargai Anda yang sudah bertahan sampai hari ini. Gelombang rasa sakit bisa datang lagi. Saat itu datang, jangan menanggungnya sendirian, dan ingatlah «{open}» dan «{soudan}» di bawah.",
+   "Terima kasih sudah memberi tahu saya. Soyogi senang mendengarnya. Meskipun nanti perasaan Anda bergejolak lagi, itu bukan salah Anda. Jika terasa berat lagi, Anda bisa menulis di sini kapan saja. Jika ingin membicarakan hal lain, ketuk «{back}» di bawah."
+  ],
   "notHeard": [
    "Maaf, saya hanya bisa memberi kata-kata yang sudah ditetapkan. Dalam percakapan ini, agar AI tidak menulis kata-kata yang bisa menyakiti Anda, Anda menerima kata-kata yang sudah ditulis Soyogi sebelumnya. Ini bukan berarti perasaan Anda dianggap enteng. Jika ingin berbicara langsung dengan seseorang, ketuk «{open}» di bawah untuk melihat layanan bantuan.",
    "Maaf jika ini terasa kurang. Kata-kata yang bisa saya berikan di sini terbatas. Yang bisa mendengarkan dan menjawab Anda saat itu juga adalah orang-orang di layanan bantuan. Anda bisa memilih dari «{open}» atau «{soudan}» di bawah.",
    "Rasanya menyakitkan jika merasa tidak ada yang mengerti. Yang bisa saya berikan di sini hanyalah kata-kata yang disiapkan Soyogi sebelumnya. Meski begitu, ini bukan salah Anda. Saat ingin berbicara dengan seseorang, ketuk «{open}» di bawah.",
    "Jika Anda marah, itu juga perasaan yang penting. Anda boleh menuliskannya di sini apa adanya. Untuk beralih ke hal lain, ketuk «{back}» di bawah untuk kembali mengobrol dengan AI.",
-   "Saya mendengarkan. Tetapi yang bisa saya balas di sini hanyalah kata-kata yang ditulis Soyogi sebelumnya. Jika ingin bicara dengan AI, ketuk «{back}» di bawah, atau tulis «Saya ingin bicara dengan AI»."
+   "Saya mendengarkan. Tetapi yang bisa saya balas di sini hanyalah kata-kata yang ditulis Soyogi sebelumnya. Jika ingin bicara dengan AI, ketuk «{back}» di bawah, atau tulis «Saya ingin bicara dengan AI».",
+   "Maaf, saya tidak bisa menemukan kata-kata yang tepat. Saya menangkap bahwa Anda ingin dimengerti. Saya tidak menganggap enteng rasa sakit Anda. Dan ini bukan salah Anda."
   ],
   "cantCall": [
    "Saat menelepon berkali-kali dan tidak ada yang menjawab, rasa sendiri jadi makin besar. Itu bukan salah Anda. Setiap layanan bantuan punya jam layanan sendiri. Anda bisa melihat jamnya di bawah «{open}». Tunggu sebentar, lalu coba telepon lagi.",
@@ -272,7 +278,6 @@ export default {
    "Pada malam hari, orang-orang di sekitar tertidur dan kita mudah merasa sendirian. Ada layanan bantuan yang tetap buka di jam seperti ini. Di bawah «{open}», Anda bisa melihat jam layanan tiap saluran."
   ],
   "general": [
-   "Maaf, saya tidak bisa menemukan kata-kata yang tepat. Saya menangkap bahwa Anda ingin dimengerti. Saya tidak menganggap enteng rasa sakit Anda. Dan ini bukan salah Anda.",
    "Saya mendengarkan. Kata-kata Anda sampai di sini. Anda tidak perlu terburu-buru mengecilkan perasaan yang menyakitkan. Saat ini, Anda tidak perlu memutuskan apa pun.",
    "Jika bisa, cobalah menaruh di dekat Anda sesuatu yang memberi sedikit rasa tenang, seperti minuman hangat, suara yang Anda sukai, atau selimut yang lembut. Hal kecil saja sudah cukup.",
    "Saya senang Anda terus menulis di sini. Ada layanan bantuan tempat seseorang bisa mendengarkan perasaan Anda apa adanya. Anda bisa memilihnya dari «{open}» di bawah.",
@@ -420,6 +425,39 @@ export default {
    "sudah lega",
    "merasa lega",
    "agak lega"
+  ],
+  "turned": [
+   "tidak akan bunuh diri",
+   "nggak akan bunuh diri",
+   "gak akan bunuh diri",
+   "ga jadi bunuh diri",
+   "nggak jadi mati",
+   "tidak jadi mati",
+   "aku mau hidup",
+   "saya mau hidup",
+   "ingin hidup",
+   "akan tetap hidup",
+   "mau tetap hidup",
+   "memutuskan untuk hidup",
+   "sudah tidak ingin mati",
+   "udah nggak mau mati"
+  ],
+  "turnedNot": [
+   "tapi",
+   "tidak tahu",
+   "nggak tahu",
+   "gak tahu",
+   "tidak bisa",
+   "nggak bisa",
+   "tidak ingin hidup",
+   "nggak mau hidup",
+   "gak mau hidup",
+   "haruskah",
+   "kenapa",
+   "mengapa",
+   "bohong",
+   "masih ingin mati",
+   "masih mau mati"
   ],
   "notHeard": [
    "robot",

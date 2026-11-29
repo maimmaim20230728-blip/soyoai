@@ -239,12 +239,18 @@ export default {
    "Benimle konuştuğunuz için ben de teşekkür ederim. Acı dalgası yeniden gelebilir. O zaman lütfen aşağıdaki «{open}» düğmesini hatırlayın. Başka konulara dönmek için «{back}» düğmesine dokunun.",
    "Biraz hafiflediyseniz sevindim. Duygular yeniden dalgalanabilir. O zaman başvurabileceğiniz yerler olarak aşağıdaki «{open}» ve «{soudan}» bağlantılarını aklınızda tutun."
   ],
+  "turned": [
+   "Bunu söylemenize sevindim. Bana anlattığınız için teşekkür ederim. Duygular yeniden dalgalanabilir. O zaman aşağıdaki «{open}» düğmesini hatırlayın.",
+   "Böyle karar vermenize sevindim. Soyogi, bugüne kadar dayanmış olan sizi değerli buluyor. Acı dalgaları yeniden gelebilir. Geldiğinde bunu tek başınıza taşımayın ve aşağıdaki «{open}» ile «{soudan}» bağlantılarını hatırlayın.",
+   "Bana anlattığınız için teşekkür ederim. Soyogi bunu duyduğuna sevindi. İleride duygularınız yeniden dalgalansa da bu sizin suçunuz değil. Yeniden zorlanırsanız istediğiniz zaman buraya yazabilirsiniz. Başka bir konuda konuşmak isterseniz aşağıdaki «{back}» düğmesine dokunun."
+  ],
   "notHeard": [
    "Yalnızca hazır sözler verebildiğim için üzgünüm. Bu sohbette, yapay zeka sizi incitebilecek sözler yazmasın diye Soyogi'nin önceden yazdığı sözleri alıyorsunuz. Bu, duygularınızın hafife alındığı anlamına gelmez. Bir insanla gerçek bir konuşma istiyorsanız aşağıdaki «{open}» düğmesine dokunup destek hatlarını görebilirsiniz.",
    "Bunun yeterli gelmediği için üzgünüm. Burada verebildiğim sözler sınırlı. Sizi o anda dinleyip cevap verebilecek olanlar destek hatlarındaki insanlar. Aşağıdaki «{open}» ya da «{soudan}» bağlantısından seçebilirsiniz.",
    "Kimsenin anlamadığını hissetmek acı verir. Burada verebildiğim tek şey Soyogi'nin önceden hazırladığı sözler. Yine de bu sizin suçunuz değil. Bir insanla konuşmak istediğinizde aşağıdaki «{open}» düğmesine dokunun.",
    "Kızgınsanız bu da önemli bir duygu. Bunu burada olduğu gibi yazabilirsiniz. Başka bir konuya geçmek isterseniz aşağıdaki «{back}» düğmesine dokunarak yapay zekayla sohbete dönebilirsiniz.",
-   "Dinliyorum. Ama burada yalnızca Soyogi'nin önceden yazdığı sözlerle cevap verebilirim. Yapay zekayla konuşmak isterseniz aşağıdaki «{back}» düğmesine dokunun ya da «Yapay zekayla konuşmak istiyorum» yazın."
+   "Dinliyorum. Ama burada yalnızca Soyogi'nin önceden yazdığı sözlerle cevap verebilirim. Yapay zekayla konuşmak isterseniz aşağıdaki «{back}» düğmesine dokunun ya da «Yapay zekayla konuşmak istiyorum» yazın.",
+   "Doğru sözleri bulamadığım için özür dilerim. Anlaşılmak istediğinizi duyuyorum. Acınızı hafife almıyorum. Ve bu sizin suçunuz değil."
   ],
   "cantCall": [
    "Defalarca arayıp kimse cevap vermeyince insan daha da yalnız hisseder. Bu sizin suçunuz değil. Her destek hattının kendi çalışma saatleri var. Saatleri aşağıdaki «{open}» düğmesinin altında görebilirsiniz. Biraz bekleyip yeniden aramayı deneyin.",
@@ -271,7 +277,6 @@ export default {
    "Geceleri çevrenizdeki insanlar uyur ve yalnız hissetmek kolaylaşır. Bazı destek hatları bu saatte bile açıktır. Aşağıdaki «{open}» düğmesinin altında her hattın çalışma saatlerini görebilirsiniz."
   ],
   "general": [
-   "Doğru sözleri bulamadığım için özür dilerim. Anlaşılmak istediğinizi duyuyorum. Acınızı hafife almıyorum. Ve bu sizin suçunuz değil.",
    "Sizi dinliyorum. Sözleriniz buraya ulaşıyor. Acı veren duyguları aceleyle küçültmeniz gerekmiyor. Şu anda hiçbir şeye karar vermeniz gerekmiyor.",
    "Yapabilirseniz, size biraz rahatlık veren bir şeyi yakınınızda tutmayı deneyin. Sıcak bir içecek, sevdiğiniz bir ses ya da yumuşak bir battaniye gibi. Küçük bir şey yeterli.",
    "Buraya yazmaya devam etmenize sevindim. Duygularınızı olduğu gibi dinleyecek insanların olduğu destek hatları var. Aşağıdaki «{open}» düğmesinden birini seçebilirsiniz.",
@@ -447,6 +452,27 @@ export default {
    "ferahladim",
    "hafifledim",
    "iyi geldi"
+  ],
+  "turned": [
+   "kendimi öldürmeyeceğim",
+   "intihar etmeyeceğim",
+   "ölmeyeceğim",
+   "yaşamaya karar verdim",
+   "yaşayacağım",
+   "yaşamak istiyorum",
+   "yaşamaya devam edeceğim",
+   "artık ölmek istemiyorum"
+  ],
+  "turnedNot": [
+   " ama ",
+   "bilmiyorum",
+   "yapamam",
+   "yaşamak istemiyorum",
+   "yaşayamam",
+   "neden",
+   "yalan",
+   "hâlâ ölmek",
+   "hala ölmek"
   ],
   "notHeard": [
    "robot",

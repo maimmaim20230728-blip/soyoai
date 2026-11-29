@@ -241,12 +241,18 @@ export default {
    "Ja też dziękuję za rozmowę. Fala bólu może wrócić. Wtedy pamiętaj o „{open}” poniżej. Aby wrócić do innych tematów, dotknij „{back}”.",
    "Cieszę się, jeśli jest ci trochę lżej. Uczucia mogą się znów zmienić. Zapamiętaj „{open}” i „{soudan}” poniżej jako miejsca, do których możesz się wtedy zwrócić."
   ],
+  "turned": [
+   "Cieszę się, że to mówisz. Dziękuję, że mi o tym piszesz. Uczucia mogą się znów zmienić. Kiedy tak się stanie, pamiętaj o „{open}” poniżej.",
+   "Cieszę się, że tak postanawiasz. Soyogi docenia, że udało ci się wytrzymać aż do dziś. Fale bólu mogą wrócić. Kiedy wrócą, nie dźwigaj tego w pojedynkę i pamiętaj o „{open}” i „{soudan}” poniżej.",
+   "Dziękuję, że mi o tym piszesz. Soyogi cieszy się, że to słyszy. Nawet jeśli później uczucia znów się zmienią, to nie twoja wina. Jeśli znów będzie ciężko, możesz tu napisać w każdej chwili. Aby porozmawiać o czymś innym, dotknij poniżej „{back}”."
+  ],
   "notHeard": [
    "Przepraszam, że mogę dać tylko gotowe słowa. W tej rozmowie dostajesz słowa przygotowane wcześniej przez Soyogi, żeby AI nie pisało słów, które mogłyby cię zranić. To nie znaczy, że twoje uczucia są traktowane lekko. Jeśli chcesz prawdziwej wymiany zdań z człowiekiem, dotknij „{open}” poniżej, aby zobaczyć telefony pomocy.",
    "Przepraszam, że to nie wydaje się wystarczające. Słowa, które mogę tu dać, są ograniczone. To ludzie w telefonach pomocy mogą cię wysłuchać i odpowiedzieć od razu. Możesz wybrać w „{open}” lub „{soudan}” poniżej.",
    "Boli, gdy czujesz, że nikt cię nie rozumie. Mogę tu dać tylko słowa przygotowane wcześniej przez Soyogi. Mimo to to nie twoja wina. Kiedy zechcesz porozmawiać z człowiekiem, dotknij „{open}” poniżej.",
    "Jeśli czujesz złość, to też ważne uczucie. Możesz ją tu napisać dokładnie tak, jak jest. Aby przejść do czegoś innego, dotknij poniżej „{back}”, aby wrócić do rozmowy z AI.",
-   "Słucham. Ale tutaj mogę odpowiadać tylko słowami napisanymi wcześniej przez Soyogi. Jeśli chcesz porozmawiać z AI, dotknij poniżej „{back}” albo napisz „Chcę porozmawiać z AI”."
+   "Słucham. Ale tutaj mogę odpowiadać tylko słowami napisanymi wcześniej przez Soyogi. Jeśli chcesz porozmawiać z AI, dotknij poniżej „{back}” albo napisz „Chcę porozmawiać z AI”.",
+   "Przepraszam, nie udało mi się znaleźć właściwych słów. Słyszę, że chcesz, żeby ktoś cię zrozumiał. Nie traktuję twojego bólu lekko. I to nie jest twoja wina."
   ],
   "cantCall": [
    "Gdy dzwonisz raz za razem i nikt nie odbiera, czujesz się jeszcze bardziej samotnie. To nie twoja wina. Każdy telefon pomocy ma własne godziny. Godziny zobaczysz w „{open}” poniżej. Poczekaj chwilę i spróbuj zadzwonić jeszcze raz.",
@@ -273,7 +279,6 @@ export default {
    "W nocy ludzie wokół śpią i łatwo poczuć się samemu. Niektóre telefony pomocy są otwarte nawet o tej porze. W „{open}” poniżej zobaczysz godziny każdego telefonu pomocy."
   ],
   "general": [
-   "Przepraszam, nie udało mi się znaleźć właściwych słów. Słyszę, że chcesz, żeby ktoś cię zrozumiał. Nie traktuję twojego bólu lekko. I to nie jest twoja wina.",
    "Słucham cię. Twoje słowa tu docierają. Nie musisz w pośpiechu zmniejszać bolesnych uczuć. Teraz nie musisz niczego decydować.",
    "Jeśli możesz, spróbuj mieć blisko coś, co da ci trochę ulgi, na przykład ciepły napój, ulubiony dźwięk albo miękki koc. Wystarczy coś małego.",
    "Cieszę się, że dalej tu do mnie piszesz. Są telefony pomocy, gdzie ktoś po prostu wysłucha tego, co teraz czujesz. Możesz wybrać jeden w „{open}” poniżej.",
@@ -434,6 +439,34 @@ export default {
    "troche lepiej",
    "ulżyło",
    "ulzylo"
+  ],
+  "turned": [
+   "nie zabiję się",
+   "nie zabije sie",
+   "nie odbiorę sobie życia",
+   "chcę żyć",
+   "chce zyc",
+   "będę żyć",
+   "bede zyc",
+   "postanowiłem żyć",
+   "postanowiłam żyć",
+   "będę żył",
+   "będę żyła",
+   "już nie chcę umrzeć",
+   "juz nie chce umrzec"
+  ],
+  "turnedNot": [
+   " ale ",
+   "nie wiem",
+   "nie mogę",
+   "nie moge",
+   "nie chcę żyć",
+   "nie chce zyc",
+   "powinienem",
+   "powinnam",
+   "dlaczego",
+   "kłamstwo",
+   "nadal chcę umrzeć"
   ],
   "notHeard": [
    "ciągle to samo",
