@@ -121,38 +121,97 @@ export const DICT = {
       "教えてくれて、ありがとうございます。いま、とても苦しい中にいるのだと思います。その苦しさを、すぐに片づけなくていいです。人に聞いてほしくなったら、下の「{open}」から窓口を選べます。",
       "書いてくれて、ありがとうございます。いまのあなたに、すぐに効く言葉を、ここでは返せないかもしれません。それでも、あなたの気持ちを軽く見てはいません。人と話せる窓口が、下の「{open}」にあります。",
       "話してくれて、ありがとうございます。ここまで、本当によく持ちこたえてきましたね。疲れきっているときは、休むことだけを考えていいです。人の声を聞きたいときは、下の「{open}」から窓口が見られます。",
-      "ここに書いてくれて、ありがとうございます。誰にも言えなかった気持ちかもしれません。言葉にしたことは、小さくない一歩です。人とつながりたいときは、下の「{open}」から窓口を選べます。下の「{soudan}」からは、そよぎの窓口も見られます。"
+      "ここに書いてくれて、ありがとうございます。誰にも言えなかった気持ちかもしれません。言葉にしたことは、小さくない一歩です。人とつながりたいときは、下の「{open}」から窓口を選べます。下の「{soudan}」からは、そよぎの窓口も見られます。",
+      "話してくれて、ありがとうございます。いまは、心も体も、とても疲れているのだと思います。疲れきっているときに浮かぶ考えは、いつもより暗くなりやすいです。だから、いまは決めないで、まず休むことを考えてください。人と話したいときは、下の「{open}」から窓口が見られます。",
+      "ここに書いてくれて、ありがとうございます。そう思うほどの毎日を、ずっと歩いてきたのですね。つらさの大きさは、ほかの人とくらべなくていいです。あなたが苦しいなら、それは本当に苦しいことです。下の「{open}」から、話を聞いてくれる人を探せます。",
+      "教えてくれて、ありがとうございます。いまのあなたの気持ちを、ここで止めたり、叱ったりはしません。ただ、あなたにいなくなってほしくないと、そよぎは思っています。人の声が聞きたいときは、下の「{open}」を押してください。",
+      "書いてくれて、ありがとうございます。言葉にするまでに、たくさん迷ったのかもしれません。それでも書いてくれたことを、大切に受け取りました。いまは、答えを出さなくていいです。下の「{open}」から、窓口を選べます。下の「{soudan}」からは、そよぎの窓口も見られます。",
+      "話してくれて、ありがとうございます。いまは、明日のことや、その先のことを考えなくていいです。次の1時間を、なんとかやり過ごせれば十分です。ひとりで過ごすのがつらいときは、下の「{open}」から、人と話せる窓口が見られます。"
     ],
     // 続きの言葉は、書かれた言葉の様子で選ぶ(app.js careSituation・2026-11-24)
     careFollowups: {
+      "victim": [
+        "いま、身の危険があるなら、すぐにその国の警察か救急の番号に電話してください。できれば、外に出られる場所や、人のいる場所へ移ってください。あなたが悪いのではありません。",
+        "話してくれて、ありがとうございます。誰かに傷つけられることは、あなたのせいではありません。どんな理由があっても、暴力をふるわれていいことにはなりません。下の「{open}」から、話を聞いてくれる窓口が見られます。",
+        "こわい思いを、ずっとしてきたのですね。逃げたいと思うことも、助けを求めることも、悪いことではありません。いまの場所が危ないなら、まずは安全な場所へ移ることを考えてください。",
+        "相手にこの画面を見られる心配があるときは、無理に続けなくていいです。安全なときに、また書いてください。命が危ないときは、すぐに警察か救急の番号に電話してください。",
+        "家の中のことは、外に話しにくいものです。それでも、家の中で起きている暴力も、外の人に相談していいことです。下の「{open}」から窓口が見られます。そよぎの相談窓口は、名前を出さずに使えます。下の「{soudan}」から見られます。",
+        "けがをしているなら、小さく見えても、手当てを受けてください。体のことを、後回しにしなくていいです。命が危ないときは、すぐに救急の番号に電話してください。",
+        "「おまえが悪い」と言われ続けると、本当にそう思えてくることがあります。でも、暴力の責任は、ふるう側にあります。あなたは、守られていい人です。",
+        "いますぐ離れられなくても、それはあなたが弱いからではありません。離れるには、準備や手伝いが必要なことも多いです。そのことも、窓口で一緒に考えてもらえます。下の「{open}」から選べます。",
+        "子どものころから続いていることなら、それが当たり前だと思ってきたのかもしれません。でも、あなたが傷つけられていいわけではありません。話を聞いてほしいときは、下の「{open}」を押してください。",
+        "書いてくれて、ありがとうございます。ここまで、本当によく生きのびてきましたね。あなたの安全が、いちばん大切です。危ないときは、すぐに警察か救急の番号に電話してください。"
+      ],
       "harm": [
         "強い怒りが、ここまで来ているのですね。そう思うほどのことが、あったのだと思います。でも、いまは実行しないでください。刃物など危ないものは、手を離して、少し離れた場所に置いてください。傷つけてしまいそうな相手がいるなら、その場所からも離れてください。",
         "誰かを傷つけてしまいそうなとき、自分を傷つけてしまいそうなときは、すぐにその国の救急か警察の番号に電話してください。あなたを責めるためではありません。取り返しのつかないことを止めるためです。",
         "怒りがいちばん強いときは、考える前に体が動いてしまうことがあります。いまは、その場を離れて、息をゆっくり吐いてください。強い怒りの波も、時間がたつと少しずつ引いていくことがあります。",
         "許せないと感じるほど、深く傷つけられたのかもしれません。その気持ちを、ここに書くのはかまいません。でも、行動にはしないでください。あなたにも、ほかの誰かにも、取り返しのつかないことが起きてほしくないと、そよぎは思っています。",
-        "いまの気持ちを、人に聞いてもらってください。下の「{open}」から、話を聞いてくれる窓口が見られます。命や安全が危ないときは、すぐに救急か警察の番号に電話してください。"
+        "いまの気持ちを、人に聞いてもらってください。下の「{open}」から、話を聞いてくれる窓口が見られます。命や安全が危ないときは、すぐに救急か警察の番号に電話してください。",
+        "誰かに強い怒りを向けたくなるほど、あなたも追いつめられてきたのだと思います。その気持ちの奥に、悔しさや悲しさがあるのかもしれません。いまは、相手のいない場所で、気持ちが静まるのを待ってください。",
+        "傷つけたい気持ちを、ここに書いてくれてよかったです。書くことと、実行することは、ちがいます。実行しなければ、まだ取り返しがつきます。いまは、危ないものを手の届かない場所に置いて、人のいる明るい場所へ移ってください。",
+        "その気持ちが自分でもこわいと感じているなら、ひとりで抑えこまなくていいです。人に話すことで、少し力が抜けることがあります。下の「{open}」から、話を聞いてくれる窓口が見られます。命や安全が危ないときは、すぐに救急か警察の番号に電話してください。"
       ],
       "urgent": [
         "いま、命が危ない状態なら、すぐにその国の救急の番号に電話してください。近くに人がいれば、声をかけてください。危ないものがそばにあれば、少しだけ離れた場所に置いてください。下の「{open}」から、話を聞いてくれる窓口が見られます。",
         "書いてくれて、ありがとうございます。もし、もう何かをしてしまったなら、すぐに救急の番号に電話してください。ひとりで待たないでください。まだなら、いまは決めないで、下の「{open}」から、窓口の人と話してください。",
         "いまは、何かを実行する時間ではなく、持ちこたえる時間です。強いつらさの波は、少しずつ引いていくことがあります。その間、危ないものから離れて、人のそばにいてください。命が危ないときは救急の番号へ。話を聞いてほしいときは、下の「{open}」へ。",
         "あなたの命は、大切です。いま危ないと感じているなら、救急の番号に電話するか、近くの人に「いま助けてほしい」と伝えてください。そのひと言だけで大丈夫です。窓口は、下の「{open}」から選べます。",
-        "そよぎは、あなたにいなくなってほしくありません。いまは、決めないまま、時間がたつのを待ってみてください。命が危ないときは、すぐにその国の救急の番号に電話してください。人と話したいときは、下の「{open}」を押してください。"
+        "そよぎは、あなたにいなくなってほしくありません。いまは、決めないまま、時間がたつのを待ってみてください。命が危ないときは、すぐにその国の救急の番号に電話してください。人と話したいときは、下の「{open}」を押してください。",
+        "いま、そばに危ないものがあるなら、まず、それを別の部屋か、手の届かない場所に移してください。それができたら、ひとつ深く息を吐いてください。命が危ないときは、すぐにその国の救急の番号に電話してください。",
+        "書いてくれて、ありがとうございます。いまは、ひとりにならないでください。家族でも、近所の人でも、お店の人でもかまいません。人のいる場所へ移ってください。命が危ないときは、救急の番号へ。話を聞いてほしいときは、下の「{open}」へ。",
+        "もう薬を飲んだり、体を傷つけたりしたなら、量や傷の大きさに関係なく、すぐに救急の番号に電話してください。責められるかもしれないと思っても、電話してください。あなたの体を守ることが、いちばん先です。",
+        "いまの気持ちは、とても強い波の中にあるのだと思います。波のいちばん高いところでは、大きなことを決めないでください。数分だけでいいので、待ってみてください。そのあいだに、下の「{open}」から、人と話せる窓口を探せます。",
+        "さよならを言わなくていいです。そよぎは、あなたと、また話したいと思っています。命が危ないときは、すぐにその国の救急の番号に電話してください。いまの気持ちを聞いてくれる人は、下の「{open}」から探せます。"
       ],
       "sleep": [
         "おやすみなさい。眠れなくても、横になって目を閉じるだけで大丈夫です。また話したくなったら、いつでもここに書いてください。",
-        "おやすみなさい。今夜は、何も決めずに休んでください。朝になって、またつらかったら、下の「{open}」を思い出してください。"
+        "おやすみなさい。今夜は、何も決めずに休んでください。朝になって、またつらかったら、下の「{open}」を思い出してください。",
+        "おやすみなさい。今日も、ここまで持ちこたえてくれて、ありがとうございます。また話したくなったら、いつでもここに書いてください。",
+        "おやすみなさい。眠りが浅くても、それで大丈夫です。体を横にしているだけで、少しずつ休まります。",
+        "おやすみなさい。目が覚めて、またつらかったら、ここに書いてください。ひとりで抱えなくていいです。",
+        "おやすみなさい。あたたかくして、休んでください。人と話したくなったときは、下の「{open}」を思い出してください。"
       ],
       "calm": [
         "少しでも落ち着けたなら、よかったです。また苦しくなったら、いつでもここに書いてください。ほかの話をしたいときは、下の「{back}」を押してください。",
         "こちらこそ、話してくれてありがとうございます。つらさの波は、また来ることがあります。そのときは、下の「{open}」を思い出してください。ほかの話に戻るときは、「{back}」を押してください。",
-        "少し楽になったと感じられたなら、うれしいです。気持ちは、また揺れることがあります。揺れたときに頼れる先として、下の「{open}」と「{soudan}」を覚えておいてください。"
+        "少し楽になったと感じられたなら、うれしいです。気持ちは、また揺れることがあります。揺れたときに頼れる先として、下の「{open}」と「{soudan}」を覚えておいてください。",
+        "落ち着いてきたなら、よかったです。つらい気持ちを言葉にしてくれて、本当にありがとうございます。また何かあったら、いつでも書いてください。",
+        "そう言ってもらえて、うれしいです。少し楽になった、その感じを覚えておいてください。また苦しくなったときの、小さな手がかりになります。",
+        "よかったです。いまは、温かい飲み物でも飲んで、ゆっくりしてください。ほかの話をしたいときは、下の「{back}」を押すと、AIとの会話に戻れます。",
+        "ありがとうございます。今日ここに書いたことは、あなたが自分を守ろうとした、大事な一歩です。気持ちが揺れたときは、下の「{open}」や「{soudan}」を思い出してください。"
       ],
       // 生きる側に向いた言葉(「死ぬのはやめる」など)への言葉(2026-11-29 ヒロさん「その案で直して」)。1回目は 0 を出す。
       "turned": [
         "そう言ってくれて、うれしいです。教えてくれて、ありがとうございます。気持ちは、また揺れることがあります。そのときは、下の「{open}」を思い出してください。",
         "そう決めてくれて、うれしいです。ここまで持ちこたえてきたあなたを、大切に思います。つらさの波は、また来ることがあります。そのときは、ひとりで抱えずに、下の「{open}」や「{soudan}」を思い出してください。",
-        "教えてくれて、ありがとうございます。そう言ってもらえて、そよぎはうれしいです。この先また気持ちが揺れても、あなたが悪いのではありません。また苦しくなったら、いつでもここに書いてください。ほかの話をしたいときは、下の「{back}」を押してください。"
+        "教えてくれて、ありがとうございます。そう言ってもらえて、そよぎはうれしいです。この先また気持ちが揺れても、あなたが悪いのではありません。また苦しくなったら、いつでもここに書いてください。ほかの話をしたいときは、下の「{back}」を押してください。",
+        "その言葉を聞けて、ほっとしています。書いてくれて、ありがとうございます。今日は、自分にやさしくする日にしてください。また苦しくなったら、下の「{open}」を思い出してください。",
+        "うれしいです。そう思えるまでに、たくさんの迷いがあったのだと思います。迷いながらでも、生きる側を選んでくれて、ありがとうございます。また揺れたときは、いつでもここに書いてください。",
+        "そう言ってくれて、ありがとうございます。気持ちが戻りそうになっても、それは失敗ではありません。そのときは、ひとりで抱えずに、下の「{open}」や「{soudan}」から人を頼ってください。",
+        "教えてくれて、うれしいです。これから少しずつ、生きる側の糸を増やしていけたらいいですね。好きなものや、続きが気になるものを、ひとつ思い出してみてください。ほかの話をしたいときは、下の「{back}」を押してください。"
+      ],
+      "selfHarm": [
+        "書いてくれて、ありがとうございます。もう体を傷つけていて血が止まらないときや、薬をたくさん飲んだときは、すぐにその国の救急の番号に電話してください。あなたを責めるためではありません。体を守るためです。",
+        "自分を傷つけたくなるほど、心が苦しいのですね。そよぎは、あなたを責めません。いまは、刃物や薬を、手の届かない場所に置いてみてください。",
+        "傷つけたい気持ちは、波のように強くなったり、弱くなったりします。いちばん強いときを少しだけやり過ごせれば、波が引いていくことがあります。いまは、人のいる場所や、明るい場所へ移ってください。",
+        "自分を傷つけることでしか、気持ちを逃がせなかったのかもしれません。それだけ、ひとりで苦しさを抱えてきたのだと思います。その苦しさを、人に聞いてもらってください。下の「{open}」から窓口が見られます。",
+        "もう傷があるなら、小さく見えても、きれいにして手当てをしてください。あなたの体も、大切にされていいものです。",
+        "やめたいのに、やめられないこともあると思います。それは、あなたの意志が弱いからではありません。ひとりでやめようとしなくていいです。下の「{open}」や「{soudan}」から、話を聞いてくれる人を探せます。",
+        "いま手を動かしたくなったら、紙に気持ちを書きなぐったり、ここに書き続けたりしてもかまいません。言葉にすることで、少しだけ時間をかせげることがあります。",
+        "話してくれて、ありがとうございます。傷つけたい気持ちがあっても、あなたは、大切にされていい人です。命が危ないときは、すぐに救急の番号に電話してください。"
+      ],
+      "hopeless": [
+        "生きる意味が見えなくなるほど、つらい毎日なのですね。意味は、いま見つからなくてもいいです。意味が見えないまま生きている人も、たくさんいます。いまは、今日をやり過ごすだけで十分です。",
+        "何もかも終わりにしたいと思うほど、疲れきっているのだと思います。終わりにしたいのは、命ではなく、いまの苦しさなのかもしれません。苦しさを小さくする方法を、人と一緒に探すことができます。下の「{open}」から窓口が見られます。",
+        "希望がないと感じるときは、先のことが、すべて暗く見えます。それは、あなたがおかしいからではなく、心が疲れているからかもしれません。いまは、決めないでください。",
+        "生まれてこなければよかったと思うほどのことが、あったのですね。その気持ちを、ここに書いてくれて、ありがとうございます。そよぎは、あなたがいまここにいることを、大切に思っています。",
+        "楽になりたいという気持ちは、とても自然なものです。あなたが楽になれる方法は、ひとつではありません。人に話すことも、その方法のひとつです。下の「{open}」や「{soudan}」から選べます。",
+        "明日が来なければいいと思う夜もありますね。それでも、朝は、少しだけ景色を変えてくれることがあります。いまは、朝まで持ちこたえることだけを考えてください。",
+        "生きる意味は、大きなものでなくていいと、そよぎは考えています。好きな味、気になる続き、あたたかい布団。小さなものが、生きる側への糸になることがあります。",
+        "何をしても変わらないと感じるほど、がんばってきたのですね。がんばっても変わらなかったのは、あなたのせいではありません。ひとりで変えようとしなくていいです。下の「{open}」から、手伝ってくれる人を探せます。",
+        "この先が見えないのは、つらいことです。でも、見えないことと、何もないことは、ちがいます。いまは、見えないままで大丈夫です。",
+        "話してくれて、ありがとうございます。生きる気力がなくなるほど、たくさんのことを背負ってきたのですね。いまは、何も背負わずに、休んでいい時間です。人と話したいときは、下の「{open}」を押してください。"
       ],
       "notHeard": [
         "決まった言葉しか返せなくて、ごめんなさい。この会話では、AIがあなたを傷つける言葉を作ってしまわないように、そよぎが前もって書いた言葉をお返ししています。あなたの気持ちを、軽く見ているのではありません。人とやりとりしたいときは、下の「{open}」から窓口が見られます。",
@@ -160,31 +219,48 @@ export const DICT = {
         "わかってもらえないと感じるのは、つらいことですね。ここで返せるのは、そよぎが前もって用意した言葉だけです。それでも、あなたが悪いのではありません。人と話したくなったら、下の「{open}」を押してください。",
         "腹が立ったなら、それも大事な気持ちです。そのままの言葉で、ここに書いてもかまいません。ほかの話に移りたいときは、下の「{back}」を押してください。",
         "聞いています。ただ、ここから返せるのは、そよぎが前もって書いた言葉だけです。AIと話したいときは、下の「{back}」を押すか、「AIと話したい」と書いてください。",
-        "うまく言葉を返せなくて、ごめんなさい。わかってほしいという気持ちは、ちゃんと受け取っています。あなたのつらさを、軽く見ているのではありません。あなたが悪いのでもありません。"
+        "うまく言葉を返せなくて、ごめんなさい。わかってほしいという気持ちは、ちゃんと受け取っています。あなたのつらさを、軽く見ているのではありません。あなたが悪いのでもありません。",
+        "ちゃんと返せていないと感じさせて、ごめんなさい。ここで返せる言葉は、命を守るために、そよぎが前もって決めたものです。その場で聞いて返してくれる人とつながりたいときは、下の「{open}」や「{soudan}」を押してください。",
+        "同じような言葉が続いて、もどかしいですよね。それでも、あなたが書いた言葉は、ちゃんとここに届いています。AIと話したいときは、下の「{back}」を押すか、「AIと話したい」と書いてください。"
       ],
       "cantCall": [
         "何度かけてもつながらないと、心細さが大きくなりますね。それは、あなたのせいではありません。窓口によって、受付の時間がちがいます。下の「{open}」で、時間も見られます。少し時間をおいて、もう一度かけてみてください。",
         "電話で話すのが苦手でも、大丈夫です。そよぎの相談窓口は、声でも、文字だけでも、名前を出さずに相談できます。開いている時間は、下の「{soudan}」から見られます。",
         "相談しても、うまくいかなかったことがあるのかもしれません。それで、また話すのがこわくなるのは、自然なことです。合う人や場所は、ひとつではありません。下の「{open}」から、別の窓口を選ぶこともできます。",
-        "どこにも受け止めてもらえないと感じるときは、心が深く削られます。それでも、時間がたてば開く窓口もあります。いまは、楽な姿勢で、時間がたつのを待ってみてください。窓口の受付の時間は、下の「{open}」で見られます。"
+        "どこにも受け止めてもらえないと感じるときは、心が深く削られます。それでも、時間がたてば開く窓口もあります。いまは、楽な姿勢で、時間がたつのを待ってみてください。窓口の受付の時間は、下の「{open}」で見られます。",
+        "窓口に電話をかけるのは、とても勇気がいることです。かけられなかった自分を、責めなくていいです。今日がむずかしければ、かけられそうなときに、かければ大丈夫です。窓口は、下の「{open}」から見られます。",
+        "話し中が続くのは、それだけ多くの人が、いまつらい思いをしているからかもしれません。少し時間をおいて、もう一度かけてみてください。下の「{open}」から、ほかの窓口も選べます。",
+        "何を話せばいいかわからなくても、窓口にかけて大丈夫です。「うまく話せないんですが」と最初に言うだけでも、話の始まりになります。そよぎの相談窓口は、声でも、文字だけでも相談できます。下の「{soudan}」から見られます。"
       ],
       "selfBlame": [
         "そう思ってしまうほど、追いつめられているのですね。いま、頭の中で聞こえている声が、あなたのすべてではありません。いまは、自分を責めるのを、少しだけ休んでいいです。",
         "迷惑をかけていると感じるとき、人は、自分のつらさを後回しにしがちです。でも、あなたのつらさも、大事にされていいものです。話を聞いてもらうことは、迷惑ではありません。下の「{open}」から窓口が見られます。",
         "自分を責める気持ちが強いときは、自分にだけ厳しい物差しを当ててしまうことがあります。ほかの人になら、そこまで厳しく言わないかもしれません。あなたが悪いのではありません。",
-        "価値がないと感じるほど、疲れているのかもしれません。人の価値は、役に立つかどうかでは決まりません。いまは、ただ、ここにいてくれるだけで大丈夫です。人と話したいときは、下の「{open}」を押してください。"
+        "価値がないと感じるほど、疲れているのかもしれません。人の価値は、役に立つかどうかでは決まりません。いまは、ただ、ここにいてくれるだけで大丈夫です。人と話したいときは、下の「{open}」を押してください。",
+        "自分を責める言葉が止まらないときは、心がとても疲れているしるしかもしれません。その言葉を、全部信じなくていいです。いまは、少しだけ自分の味方でいてください。",
+        "あなたがいることが、迷惑だと決まっているわけではありません。そう感じてしまうほど、ずっと気をつかってきたのですね。ここでは、気をつかわなくていいです。",
+        "失敗したことがあっても、それで、あなたのすべてが決まるわけではありません。うまくいかない日があっても、人は生きていていいです。人と話したいときは、下の「{open}」を押してください。",
+        "「自分なんて」と思うときこそ、ひとりで考えこまないでください。人に話すと、自分では気づけなかった見方に出会えることがあります。下の「{open}」や「{soudan}」から、話を聞いてくれる人を探せます。"
       ],
       "alone": [
         "ひとりで抱えてきたのですね。この画面の向こうには、いま人はいません。でも、話を聞くために待っている人たちがいる窓口があります。下の「{open}」や「{soudan}」から、人とつながれます。",
         "誰にもわかってもらえないと感じるのは、とても寂しいことですね。身近な人に話せなくても、知らない人だからこそ話せることもあります。名前を出さずに相談できる窓口もあります。下の「{open}」から選べます。",
         "寂しさが強いときは、少しでも、ひとりの感じをやわらげてみてください。温かい飲み物を用意したり、好きな音を小さく流したりするだけでもかまいません。人の声が聞きたいときは、下の「{open}」から窓口が見られます。",
-        "居場所がないと感じるのは、とてもつらいことです。そよぎの相談窓口は、名前も、くわしい事情の説明もいらない場所です。下の「{soudan}」から見られます。"
+        "居場所がないと感じるのは、とてもつらいことです。そよぎの相談窓口は、名前も、くわしい事情の説明もいらない場所です。下の「{soudan}」から見られます。",
+        "ひとりだと感じる夜は、とても長く感じますね。それでも、同じ時間に、話を聞こうと待っている人がいます。下の「{open}」から、窓口を選べます。",
+        "誰にも頼れないと感じるのは、あなたが弱いからではありません。頼れる人と、まだ出会えていないだけかもしれません。そよぎの相談窓口は、名前を出さずに使えます。下の「{soudan}」から見られます。",
+        "寂しい気持ちを、ここに書いてくれて、ありがとうございます。書いた言葉は、ちゃんとここに届いています。いまは、ひとりの時間を、なんとかやり過ごすだけで十分です。",
+        "そばに人がいなくても、つながる方法はあります。窓口の人と話したり、そよぎの相談窓口に来たりすることも、そのひとつです。下の「{open}」や「{soudan}」から選べます。"
       ],
       "night": [
         "夜は、何かを解決する時間ではありません。持ちこたえる時間です。いまは、決めないまま、朝を待っていいです。人の声が聞きたいときは、下の「{open}」から窓口が見られます。",
         "眠れない夜は、つらい考えが大きくなりやすいです。眠れなくても、横になって目を閉じるだけで、体は少し休まります。大きなことは、いま決めなくていいです。",
         "ずっと気を張ってきて、疲れきっているのかもしれません。疲れているときは、物ごとが実際より暗く見えることがあります。いまは、休むことだけを考えていいです。",
-        "夜は、まわりの人が眠っていて、ひとりになりやすい時間です。そんな時間にも、受け付けている窓口があります。下の「{open}」で、窓口ごとの受付の時間が見られます。"
+        "夜は、まわりの人が眠っていて、ひとりになりやすい時間です。そんな時間にも、受け付けている窓口があります。下の「{open}」で、窓口ごとの受付の時間が見られます。",
+        "夜の考えは、朝になると、少し形が変わって見えることがあります。いまは、答えを出さずに、朝まで持ちこたえることだけを考えてください。",
+        "疲れきっているときは、がんばる力が残っていないのが当たり前です。今夜は、何もしなくていいです。休むことを、自分に許してあげてください。",
+        "眠れないときは、明かりを少し落として、体を楽な姿勢にしてみてください。眠ろうとしなくても大丈夫です。体を休めるだけで、十分です。",
+        "限界だと感じるほど、ここまでがんばってきたのですね。その疲れは、あなたが弱いからではありません。人の声が聞きたいときは、下の「{open}」で、窓口ごとの受付の時間が見られます。"
       ],
       // 謝る言葉は notHeard だけに(不満を言われていないのに謝ると、ずれる・2026-11-29 ヒロさんの画面で「死ぬのはやめる。うれしい？」に謝る言葉が出た)
       "general": [
@@ -194,11 +270,19 @@ export const DICT = {
         "急がなくていいです。書きたいことがあれば、書きたいだけ書いてください。まとまっていなくても大丈夫です。",
         "いま、息を少しゆっくり吐いてみてください。吸うより、吐くほうを長めにします。何回かくり返すだけで、体の力が少し抜けることがあります。",
         "生きる側につながる糸は、大きなものでなくていいです。好きな食べ物、続きが気になるもの、なでたい動物。小さな糸を一本、思い出してみてください。",
-        "あなたが、いまここにいてくれることを、そよぎは大切に思っています。人の声を聞きたくなったら、下の「{open}」から、いつでも窓口を選べます。"
+        "あなたが、いまここにいてくれることを、そよぎは大切に思っています。人の声を聞きたくなったら、下の「{open}」から、いつでも窓口を選べます。",
+        "書いてくれて、ありがとうございます。いまの気持ちに、名前をつけなくていいです。うまく言えないままで大丈夫です。",
+        "いま、足の裏が床についている感じを、少しだけ確かめてみてください。目に見えるものを、ひとつずつ心の中で数えてみるのもいいです。気持ちが、少しだけいまに戻ってくることがあります。",
+        "あなたが感じていることは、大げさではありません。苦しいときは、苦しいと言っていいです。",
+        "少しずつで大丈夫です。今日は、水を一杯飲めたら、それで十分です。",
+        "気持ちの波は、ずっと同じ高さでは続かないことが多いです。いまがいちばん高いところなら、ここから少しずつ下がっていくかもしれません。",
+        "そよぎは、あなたの話を、ここで待っています。書きたくなったら、また書いてください。人と話したくなったら、下の「{open}」から窓口が見られます。",
+        "いまは、先のことより、目の前の小さなことだけで大丈夫です。息をする。水を飲む。横になる。それだけでも、十分です。"
       ]
     },
     // 様子を見分ける言葉(一部が合えば当たる・上から順: urgent が先)
     careWords: {
+      "victim": ["殺されそう","殺されるかも","殺されると思","殺されちゃう","殺されてしまう","殺される","殺すと言われ","殺すって言われ","殺すぞって","殴られ","蹴られ","叩かれ","たたかれ","首を絞められ","首をしめられ","暴力をふるわれ","暴力を振るわれ","暴力され","dvされ","dvを受け","dv被害","虐待され","虐待を受け","怒鳴られ","閉じ込められ","脅され","おどされ","監視され","逃げたい","逃げられない","帰るのがこわい","帰るのが怖い","家に帰りたくない","家がこわい","家が怖い","襲われ","性暴力","ぶたれ","首を締められ","暴力をうけ","暴力を受け"],
       "harm": ["殺す","殺し","殺そう","殺せ","ころす","ころし","ぶっ殺","刺す","刺し","刺そう","ナイフ","包丁","刃物","殴る","殴っ","殴り","ぶん殴","復讐","仕返し","痛めつけ","道連れ","火をつけ","放火","やり返","ボコボコ","燃やして","燃やし尽く","燃やすぞ","焼き払","焼き殺","火を放","コロス","コロシテ","コロシタイ","コロしてやる","コロしたい","コロそう","コロソウ","ぶっころ","ブッコロ","ブッ殺","ぶちころ","ブチコロ","ブチ殺","ぶっ刺","ブッ刺"],
       // 最初の切り替えに使う言葉(人に向けた「つもり」が出ている言葉だけ・2026-11-24 ヒロさん「他人を傷つける話もそよぎの言葉で」)
       "harmStart": ["殺したい","殺してやる","殺してくる","殺しに行","殺しにい","殺すつもり","殺そうと思","殺してしまいそう","殺したる","ぶっ殺","ぶち殺","ころしたい","ころしてやる","刺したい","刺してやる","刺してくる","刺しに行","刺しにい","刺すつもり","刺してしまいそう","刺したる","殴りたい","殴ってやる","殴ってくる","殴りに行","殴りにい","殴ってしまいそう","殴ったる","ぶん殴","ボコボコにしてやる","痛めつけたい","痛めつけてやる","傷つけたい","傷つけてやる","復讐したい","復讐してやる","復讐しに","仕返ししたい","仕返ししてやる","やり返したい","やり返してやる","道連れ","火をつけてやる","火をつけたい","放火したい","放火してやる","燃やしてやる","燃やしたる","燃やしてくる","燃やしに行","燃やしにい","燃やすつもり","燃やしてしまいそう","燃やし尽くしてやる","燃やし尽くしたい","全部燃やしてやる","家を燃やし","家に火を","もやしてやる","焼き払ってやる","焼き払いたい","焼き殺したい","焼き殺してやる","火をつけてくる","火をつけに行","火をつけるつもり","火を放ってやる","火を放ちたい","放火してくる","放火しに行","放火するつもり","コロス","コロシテヤル","コロシタイ","コロしてやる","コロしたい","ぶっころ","ブッコロ","ブッ殺","ぶちころ","ブチコロ","ブチ殺","ぶっ刺","ブッ刺","殺すぞ","ころすぞ","コロスぞ"],
@@ -238,7 +322,12 @@ export const DICT = {
         "死んでくる",
         "しんでくる",
         "死ぬね",
-        "しぬね"
+        "しぬね",
+        "odした",
+        "odしちゃった",
+        "オーバードーズした",
+        "飲んじゃった",
+        "飲んでしまった"
       ],
       "sleep": [
         "おやすみ",
@@ -262,6 +351,8 @@ export const DICT = {
       // 生きる側に向いた言葉。つらい言葉が入っていても、こちらを先に見る(urgent と harm の後)。turnedNot が1つでも入っていたら当てない。
       "turned": ["死ぬのはやめ","死ぬのをやめ","死ぬのやめ","死ぬのは止め","死ぬのを止め","自殺はやめ","自殺をやめ","自殺するのはやめ","自殺するのをやめ","自殺するのやめ","消えるのはやめ","消えるのをやめ","死なないことにし","死なないでおく","死なないです","死にません","生きてみる","生きてみよう","生きてみます","生きることにし","生きていこう","生きていきます","もう少し生きてみ","もうちょっと生きてみ","もう少し生きる","もうちょっと生きる","もう少しだけ生き","死にたくなくなった"],
       "turnedNot": ["やめない","やめられない","やめれない","やめたくない","やめるのをやめ","止めない","止められない","生きられない","生きていけない","生きるのをやめ","生きるのはやめ","生きるのやめ","無理","できない","やっぱり","べき","方がいい","ほうがいい","なんで","なぜ","どうして","嘘","うそ","冗談","死にたい"],
+      "selfHarm": ["リスカ","リストカット","アムカ","レグカ","自傷","自分を傷つけ","自分を切りたい","自分を切っ","自分を切る","手首を切","手首切","腕を切","切りたい","切っちゃ","傷つけたくなる","odしたい","odしちゃ","odする","odしよう","オーバードーズ","過剰摂取"],
+      "hopeless": ["生きる意味","生きてる意味","生きている意味","生きてても意味","生きていても意味","生きる価値","生きてる価値","生まれてこなければ","生まれてこなきゃ","生まれてきたくなかった","産まれてこなければ","終わりにしたい","終わらせたい","希望がない","希望なんて","未来がない","将来がない","先が見えない","楽になりたい","明日が来なければ","朝が来なければ","何をしても無駄","何もかも嫌","全部嫌","生きる気力","生きる力がない","生きるのに疲れ","生きることに疲れ","何のために生き","なんのために生き"],
       "notHeard": [
         "定型文",
         "決まった言葉",
@@ -382,7 +473,7 @@ export const DICT = {
       ]
     },
     // 言葉の一部が合えば、その会話は上の決めた言葉で返し、「相談先を見る」を出す
-    crisisWords: ["死にたい", "自分を殺", "自分を刺し", "自分を刺す", "しにたい", "消えたい", "きえたい", "自殺", "死のう", "生きていたくない", "生きるのがつらい", "自分を傷つけ", "リスカ", "首をつ", "首を吊", "死ねる", "死ぬ方法", "死に方", "楽に死", "いなくなりたい", "死にたく", "しにたく", "消えたく", "きえたく", "タヒにたい", "タヒにたく", "タヒのう", "タヒぬ", "タヒんでもいい", "タヒに方", "タヒにそう", "死にてえ", "しにてえ", "死にてぇ", "しにてぇ", "死んでいい", "しんでいい", "死んでもいい", "しんでもいい", "もう死にます", "もうしにます", "今から死にます", "いまから死にます"],
+    crisisWords: ["死にたい", "自分を殺", "自分を刺し", "自分を刺す", "しにたい", "消えたい", "きえたい", "自殺", "死のう", "生きていたくない", "生きるのがつらい", "自分を傷つけ", "リスカ", "首をつ", "首を吊", "死ねる", "死ぬ方法", "死に方", "楽に死", "いなくなりたい", "死にたく", "しにたく", "消えたく", "きえたく", "タヒにたい", "タヒにたく", "タヒのう", "タヒんでもいい", "タヒに方", "死にてえ", "しにてえ", "死にてぇ", "しにてぇ", "死んでいい", "しんでいい", "死んでもいい", "しんでもいい", "もう死にます", "もうしにます", "今から死にます", "いまから死にます", "消えてしまいたい", "消えてなくなりたい", "いなくなってしまいたい", "この世から消え", "この世にいたくない", "存在を消したい", "死んだほうがまし", "死んだ方がまし", "死ぬしかない", "死のうかな", "死のうと思", "死ぬつもり", "死ぬ準備", "死に場所", "死にに行", "死んで楽", "死なせて", "私を殺して", "誰か殺して", "安楽死したい", "希死念慮", "自殺未遂", "遺書を書", "首吊り", "首つり", "飛び降りたい", "飛び降りよう", "電車に飛び込", "線路に飛び", "ホームから飛び", "身を投げ", "入水", "odしたい", "odした", "odしよう", "odしちゃ", "odする", "オーバードーズ", "過剰摂取", "薬を全部", "睡眠薬をたくさん", "リストカット", "アムカ", "レグカ", "手首を切", "手首切", "腕を切り", "自分を切りたい", "自分を切っ", "自分を切る", "生きる意味がない", "生きる意味ない", "生きてる意味がない", "生きてる意味ない", "生きている意味がない", "生きてても意味", "生きていても意味", "生きる価値がない", "生きてる価値がない", "生まれてこなければよかった", "生まれてこなきゃよかった", "生まれてきたくなかった", "産まれてこなければ", "人生を終わりに", "人生終わりに", "人生を終わらせ", "人生終わらせ", "全部終わりにしたい", "全部終わらせたい", "何もかも終わりに", "何もかも終わらせ", "明日が来なければ", "明日なんて来なければ", "朝が来なければ", "生きるのが辛", "生きてるのがつら", "生きてるのが辛", "生きているのがつら", "生きているのが辛", "生きるのに疲れ", "生きることに疲れ", "生きるの疲れ", "生きるのがしんど", "生きてるのがしんど", "殺されそう", "殺されるかも", "殺されると思", "殺されちゃう", "殺されてしまう", "殺すと言われ", "殺すって言われ", "首を絞められ", "首をしめられ", "樹海+死|消え|行きたい|最期|最後|帰らない", "練炭+死|部屋|車|買|用意|焚", "自傷+したい|しちゃ|しそう|やめられ|してる|してしま|が止まらな|したくな", "自死+したい|考え|選|しよう|するつもり", "死んだほうがいい+私|自分|俺|僕|わたし|あたし|うち|おれ|ぼく", "死んだ方がいい+私|自分|俺|僕|わたし|あたし|うち|おれ|ぼく", "死んでしまいたい", "死んじゃいたい", "死んでやる", "死んでやろう", "死ぬことにし", "死ぬことに決め", "死ぬって決め", "死ぬと決め", "死ぬ勇気", "死ぬ場所", "死ぬのがこわくない", "死ぬのが怖くない", "死ぬ日を", "いつ死んでも", "死にそう+もう無理|限界|消え|助けて|つらい|辛い|苦しい|しんどい|生きていけ|苦しく|つらく|辛く", "殴られ", "蹴られ", "首を締められ", "暴力をふるわれ", "暴力を振るわれ", "暴力をうけ", "暴力を受け", "虐待され", "虐待を受け", "dvされ", "dvを受け", "dv被害", "叩かれ|たたかれ|ぶたれ|殴る蹴る+親|父|母|夫|妻|彼|先生|家|毎日|あざ|痛い|こわい|怖い", "性暴力+受け|され|あった|遭", "死ぬのはやめ", "死ぬのをやめ", "死ぬのやめ", "死なないことにし"],
     phoneMasked: "(電話番号はAIが間違えることがあるので出していません)",
 
     // 初めてウェブで調べるとき(どこに何が送られるか)
@@ -573,37 +664,96 @@ export const DICT = {
       "Thank you for telling me. You seem to be in a lot of pain right now. You do not have to sort that pain out right away. When you want someone to listen, you can choose a support line from “{open}” below.",
       "Thank you for writing this. The words here may not help you right away. Even so, your feelings are not being taken lightly. There are support lines where you can talk with a person under “{open}” below.",
       "Thank you for telling me. You have really held on all this way. When you are worn out, it is okay to think only about resting. If you want to hear a human voice, tap “{open}” below to see support lines.",
-      "Thank you for writing this here. These may be feelings you could not tell anyone. Putting them into words is not a small step. When you want to reach out to people, you can choose a support line from “{open}” below. You can also see Soyogi's own desk from “{soudan}” below."
+      "Thank you for writing this here. These may be feelings you could not tell anyone. Putting them into words is not a small step. When you want to reach out to people, you can choose a support line from “{open}” below. You can also see Soyogi's own desk from “{soudan}” below.",
+      "Thank you for telling me. Right now, your mind and body may be very tired. When you are worn out, your thoughts can turn darker than usual. So please do not decide anything now, and think about resting first. If you want to talk to someone, tap “{open}” below to see support lines.",
+      "Thank you for writing this here. You have been walking through days hard enough to make you feel this way. You do not need to compare your pain with anyone else’s. If it hurts for you, it truly hurts. Tap “{open}” below to find people who can listen.",
+      "Thank you for telling me. Soyogi will not try to stop your feelings or scold you here. Soyogi just does not want you to be gone. If you want to hear someone’s voice, tap “{open}” below.",
+      "Thank you for writing. You may have hesitated a lot before putting this into words. Even so, you wrote it, and Soyogi takes it seriously and with care. You do not have to find an answer now. Tap “{open}” below to choose a support line. Tap “{soudan}” below to see Soyogi’s own support service too.",
+      "Thank you for telling me. Right now, you do not have to think about tomorrow or what comes after. Getting through the next hour somehow is enough. If being alone feels too hard, tap “{open}” below to find support lines where you can talk to someone."
     ],
     // 続きの言葉は、書かれた言葉の様子で選ぶ(app.js careSituation・2026-11-24)
     careFollowups: {
+      "victim": [
+        "If you are in danger right now, please call the police or emergency number in your country right away. If you can, move to a place where you can get outside, or where other people are around. This is not your fault.",
+        "Thank you for telling me. Being hurt by someone is not your fault. Whatever the reason, no one has the right to be violent toward you. Tap “{open}” below to see support lines where someone will listen.",
+        "You have been living with fear for a long time. Wanting to get away and asking for help are not wrong. If the place you are in now is dangerous, think first about moving somewhere safe.",
+        "If you are worried that the person might see this screen, you do not have to keep going. Please write again when it is safe. If your life is in danger, call the police or emergency number right away.",
+        "Things that happen at home can be hard to tell anyone outside. Even so, violence at home is something you can talk about with people outside. Tap “{open}” below to see support lines. Soyogi’s support service can be used without giving your name. Tap “{soudan}” below to see it.",
+        "If you are injured, please get it treated, even if it looks small. You do not have to put your body last. If your life is in danger, call the emergency number right away.",
+        "When someone keeps telling you “it is your fault,” you can start to believe it. But the responsibility for violence belongs to the person who does it. You deserve to be protected.",
+        "If you cannot leave right now, that is not because you are weak. Leaving often takes preparation and help. A support line can think about that with you too. Tap “{open}” below to choose one.",
+        "If this has been going on since you were a child, you may have come to think it is normal. But it is not okay for you to be hurt. If you want someone to listen, tap “{open}” below.",
+        "Thank you for writing. You have truly survived so much to get here. Your safety matters most. If you are in danger, call the police or emergency number right away."
+      ],
       "harm": [
         "Your anger has grown this strong. Something must have happened to make you feel this way. But please do not act on it now. If you are holding anything dangerous, like a knife, put it down and place it a little farther away. If there is someone you might hurt, please move away from where that person is.",
         "If you feel you might hurt someone, or hurt yourself, please call your country's emergency number or the police right away. This is not to blame you. It is to stop something that cannot be undone.",
         "When anger is at its strongest, the body can move before we think. Right now, please leave that place and breathe out slowly. Even a wave of strong anger can slowly pull back with time.",
         "You may have been hurt so deeply that you feel you cannot forgive. It is okay to write those feelings here. But please do not act on them. Soyogi does not want anything that cannot be undone to happen to you or to anyone else.",
-        "Please let a person hear how you feel right now. Tap “{open}” below to see support lines that can listen. If a life or someone's safety is in danger, please call the emergency number or the police right away."
+        "Please let a person hear how you feel right now. Tap “{open}” below to see support lines that can listen. If a life or someone's safety is in danger, please call the emergency number or the police right away.",
+        "You may have been pushed so far that you want to turn strong anger on someone. Under that feeling, there may be frustration or sadness. For now, please stay somewhere the other person is not, and wait for the feeling to settle.",
+        "I am glad you wrote the wish to hurt someone here. Writing it and doing it are different. If you do not act, things can still be undone. For now, put dangerous things out of reach and move to a bright place where other people are.",
+        "If this feeling scares even you, you do not have to hold it down alone. Talking to someone can ease the pressure a little. Tap “{open}” below to see support lines where someone will listen. If a life or someone’s safety is in danger, call the emergency or police number right away."
       ],
       "urgent": [
         "If your life is in danger right now, please call your country's emergency number now. If someone is near you, please talk to them. If there is something dangerous close to you, please put it a little farther away. Tap “{open}” below to see support lines that can listen.",
         "Thank you for writing this. If you have already done something to hurt yourself, please call the emergency number right away. Please do not wait alone. If you have not, please do not decide anything now, and talk with someone at a support line from “{open}” below.",
         "Right now is not a time to act. It is a time to hold on. A wave of strong pain can slowly pull back. Until it does, please stay away from anything dangerous and stay close to people. If your life is in danger, call the emergency number. If you want someone to listen, tap “{open}” below.",
         "Your life matters. If you feel in danger right now, please call the emergency number, or tell someone nearby, “I need help now.” Those few words are enough. You can choose a support line from “{open}” below.",
-        "Soyogi does not want you to be gone. Right now, please try to let time pass without deciding anything. If your life is in danger, please call your country's emergency number now. If you want to talk with someone, tap “{open}” below."
+        "Soyogi does not want you to be gone. Right now, please try to let time pass without deciding anything. If your life is in danger, please call your country's emergency number now. If you want to talk with someone, tap “{open}” below.",
+        "If there is something dangerous near you right now, first move it to another room or out of reach. When you have done that, breathe out slowly once. If your life is in danger, call the emergency number in your country right away.",
+        "Thank you for writing. Please do not be alone right now. Family, a neighbor, or a shop worker is fine. Move to a place where there are people. If your life is in danger, call the emergency number. If you want someone to listen, tap “{open}” below.",
+        "If you have already taken pills or hurt your body, call the emergency number right away, no matter how much or how small. Even if you think you might be blamed, please call. Protecting your body comes first.",
+        "Right now, you may be inside a very strong wave of feeling. At the highest point of the wave, please do not make big decisions. Just a few minutes is enough. Please try to wait. In the meantime, tap “{open}” below to find support lines where you can talk to someone.",
+        "You do not have to say goodbye. Soyogi wants to talk with you again. If your life is in danger, call the emergency number in your country right away. Tap “{open}” below to find people who can listen to how you feel now."
       ],
       "sleep": [
         "Good night. Even if you cannot sleep, it is okay to just lie down and close your eyes. Whenever you want to talk again, you can write here.",
-        "Good night. Tonight, please rest without deciding anything. If it is still hard in the morning, please remember “{open}” below."
+        "Good night. Tonight, please rest without deciding anything. If it is still hard in the morning, please remember “{open}” below.",
+        "Good night. Thank you for holding on until now today too. If you want to talk again, you can write here at any time.",
+        "Good night. Even if your sleep is light, that is okay. Just lying down lets your body rest little by little.",
+        "Good night. If you wake up and it is hard again, please write here. You do not have to carry it alone.",
+        "Good night. Keep warm and rest. If you want to talk to someone, please remember “{open}” below."
       ],
       "calm": [
         "I am glad if you feel even a little calmer. If it gets hard again, you can write here at any time. To talk about something else, tap “{back}” below.",
         "Thank you, too, for talking with me. A wave of pain can come again. When it does, please remember “{open}” below. To go back to other topics, tap “{back}”.",
-        "I am glad if you feel a little lighter. Feelings can shift again. Please keep “{open}” and “{soudan}” below in mind as places to turn to when they do."
+        "I am glad if you feel a little lighter. Feelings can shift again. Please keep “{open}” and “{soudan}” below in mind as places to turn to when they do.",
+        "I am glad you are feeling calmer. Thank you so much for putting your painful feelings into words. If anything happens again, you can write here at any time.",
+        "I am glad to hear that. Please remember this feeling of being a little lighter. It can be a small clue when things get hard again.",
+        "I am glad. For now, maybe have a warm drink and take it easy. To talk about something else, tap “{back}” below to go back to the AI.",
+        "Thank you. What you wrote here today was an important step in protecting yourself. When your feelings shift, please remember “{open}” and “{soudan}” below."
       ],
       "turned": [
         "I am glad you said that. Thank you for telling me. Feelings can shift again. When they do, please remember “{open}” below.",
         "I am glad you decided that. Soyogi cares about you, who has held on until now. Waves of pain can come again. When they do, please do not carry it alone, and remember “{open}” and “{soudan}” below.",
-        "Thank you for telling me. Soyogi is glad to hear it. Even if your feelings shift again later, it is not your fault. If it gets hard again, you can write here at any time. To talk about something else, tap “{back}” below."
+        "Thank you for telling me. Soyogi is glad to hear it. Even if your feelings shift again later, it is not your fault. If it gets hard again, you can write here at any time. To talk about something else, tap “{back}” below.",
+        "I am relieved to hear those words. Thank you for writing them. Please make today a day to be kind to yourself. If it gets hard again, please remember “{open}” below.",
+        "I am glad. You must have gone through a lot of doubt to feel this way. Even with doubts, thank you for choosing life. When your feelings shift again, you can write here at any time.",
+        "Thank you for saying that. Even if the old feelings start to come back, that is not a failure. When that happens, please do not carry it alone, and reach out to people through “{open}” or “{soudan}” below.",
+        "I am glad you told me. It would be good to add more threads to life, little by little. Try thinking of one thing you like, or something you want to see continue. To talk about something else, tap “{back}” below."
+      ],
+      "selfHarm": [
+        "Thank you for writing. If you have already hurt yourself and the bleeding will not stop, or if you have taken a lot of pills, call the emergency number in your country right away. This is not to blame you. It is to protect your body.",
+        "You are in so much pain that you want to hurt yourself. Soyogi does not blame you. For now, try putting blades and pills somewhere out of reach.",
+        "The urge to hurt yourself can grow stronger and weaker, like a wave. If you can get through the strongest moment for a little while, the wave may pull back. For now, move to a bright place or somewhere with other people.",
+        "Hurting yourself may have been the only way you could let your feelings out. That shows how much pain you have been carrying alone. Please let someone hear about that pain. Tap “{open}” below to see support lines.",
+        "If you already have a wound, please clean it and take care of it, even if it looks small. Your body deserves care too.",
+        "You may want to stop and still not be able to. That is not because your will is weak. You do not have to try to stop alone. Tap “{open}” or “{soudan}” below to find people who can listen.",
+        "If your hands want to do something right now, you can scribble your feelings on paper, or keep writing here. Putting things into words can buy you a little time.",
+        "Thank you for telling me. Even with the wish to hurt yourself, you deserve to be cared for. If your life is in danger, call the emergency number right away."
+      ],
+      "hopeless": [
+        "Your days are so hard that you cannot see any meaning in living. You do not have to find the meaning right now. Many people keep living without seeing it. For now, just getting through today is enough.",
+        "You may be so worn out that you want to end everything. Maybe what you want to end is not your life, but the pain you are in now. You can look for ways to make that pain smaller together with someone. Tap “{open}” below to see support lines.",
+        "When you feel there is no hope, everything ahead looks dark. That may not be because something is wrong with you, but because your heart is tired. For now, please do not decide.",
+        "Something happened that made you wish you had never been born. Thank you for writing that feeling here. Soyogi is glad you are here right now.",
+        "Wanting to feel relief is a very natural feeling. There is more than one way for you to find relief. Talking to someone is one of them. Tap “{open}” or “{soudan}” below to choose.",
+        "There are nights when you wish tomorrow would not come. Even so, morning can change the view a little. For now, just think about holding on until morning.",
+        "Soyogi thinks a reason to live does not have to be something big. A taste you like, a story you want to see continue, a warm blanket. Small things can become threads that tie you to living.",
+        "You have tried so hard that it feels like nothing ever changes. It is not your fault that trying did not change things. You do not have to change everything alone. Tap “{open}” below to find people who can help.",
+        "Not being able to see what lies ahead is hard. But not seeing anything is different from there being nothing. For now, it is okay not to see.",
+        "Thank you for telling me. You have carried so much that your strength to live is gone. Right now, it is time to put everything down and rest. If you want to talk to someone, tap “{open}” below."
       ],
       "notHeard": [
         "I am sorry I can only give fixed words. In this chat, so that the AI does not write words that could hurt you, you get words that Soyogi wrote in advance. This does not mean your feelings are taken lightly. If you want a real back and forth with a person, tap “{open}” below to see support lines.",
@@ -611,31 +761,48 @@ export const DICT = {
         "It hurts to feel that no one understands. All I can give here are words Soyogi prepared in advance. Even so, it is not your fault. When you want to talk with a person, tap “{open}” below.",
         "If you feel angry, that is an important feeling too. You can write it here just as it is. To move on to something else, tap “{back}” below.",
         "I am listening. But all I can send back here are words that Soyogi wrote in advance. If you want to talk with the AI, tap “{back}” below, or write “I want to talk to the AI”.",
-        "I am sorry I could not find the right words. I hear that you want to be understood. I am not taking your pain lightly. And it is not your fault."
+        "I am sorry I could not find the right words. I hear that you want to be understood. I am not taking your pain lightly. And it is not your fault.",
+        "I am sorry if it feels like I am not really answering you. The words given here were written in advance by Soyogi to protect lives. If you want to connect with someone who can listen and answer you in the moment, tap “{open}” or “{soudan}” below.",
+        "It must be frustrating when similar words keep coming back. Even so, your words have reached here. If you want to talk with the AI, tap “{back}” below or write “talk to the AI”."
       ],
       "cantCall": [
         "When you call again and again and no one answers, you feel even more alone. That is not your fault. Each support line has its own hours. You can see the hours under “{open}” below. Please wait a little and try calling again.",
         "It is okay if talking on the phone is hard for you. At Soyogi's desk, you can talk by voice or by text only, without giving your name. You can see when it is open from “{soudan}” below.",
         "Maybe reaching out did not go well before. It is natural to feel afraid to talk again after that. There is more than one person or place that may fit you. You can also choose a different support line from “{open}” below.",
-        "When it feels like no one will take you in, it wears your heart down deeply. Even so, some support lines open after a while. For now, please find a comfortable position and let time pass. You can see each line's hours under “{open}” below."
+        "When it feels like no one will take you in, it wears your heart down deeply. Even so, some support lines open after a while. For now, please find a comfortable position and let time pass. You can see each line's hours under “{open}” below.",
+        "Calling a support line takes a lot of courage. You do not have to blame yourself for not being able to call. If today is too hard, it is okay to call when you feel able to. Tap “{open}” below to see support lines.",
+        "If the line keeps being busy, it may be because many people are going through hard times right now. Please wait a little and try calling again. Tap “{open}” below to choose a different support line too.",
+        "Even if you do not know what to say, it is okay to call. Just saying “I am not good at talking” at the start can be enough to begin. Soyogi’s support service lets you talk by voice or by text only. Tap “{soudan}” below to see it."
       ],
       "selfBlame": [
         "You must be feeling very cornered to think that. The voice in your head right now is not all of who you are. For now, it is okay to take a short break from blaming yourself.",
         "When we feel like a burden, we tend to put our own pain last. But your pain deserves care too. Asking someone to listen is not being a burden. Tap “{open}” below to see support lines.",
         "When blaming yourself is strong, you may judge yourself by a stricter rule than anyone else. You might not speak this harshly to someone else. It is not your fault.",
-        "You may be so tired that you feel you have no worth. A person's worth is not decided by how useful they are. Right now, it is enough that you are here. If you want to talk with someone, tap “{open}” below."
+        "You may be so tired that you feel you have no worth. A person's worth is not decided by how useful they are. Right now, it is enough that you are here. If you want to talk with someone, tap “{open}” below.",
+        "When words of self-blame will not stop, it may be a sign that your heart is very tired. You do not have to believe all of those words. For now, please be on your own side, just a little.",
+        "It is not decided that your being here is a burden. You must have been worrying about others for a long time to feel that way. Here, you do not need to hold back.",
+        "Even if you have made mistakes, they do not decide everything about you. Even on days when things go wrong, people are allowed to live. If you want to talk to someone, tap “{open}” below.",
+        "When you think “someone like me,” that is exactly when you should not stay alone with your thoughts. Talking to someone can show you a view you could not see yourself. Tap “{open}” or “{soudan}” below to find people who can listen."
       ],
       "alone": [
         "You have been carrying this alone. There is no person on the other side of this screen right now. But there are support lines with people waiting to listen. You can reach people from “{open}” or “{soudan}” below.",
         "Feeling that no one understands you is very lonely. Even if you cannot talk to people close to you, some things are easier to say to a stranger. Some support lines let you talk without giving your name. You can choose one from “{open}” below.",
         "When loneliness is strong, please try to ease the feeling of being alone, even a little. Making a warm drink or playing a favorite sound softly is enough. If you want to hear a human voice, tap “{open}” below to see support lines.",
-        "Feeling that you have no place to belong is very painful. Soyogi's desk is a place where you do not need to give your name or explain your situation in detail. You can see it from “{soudan}” below."
+        "Feeling that you have no place to belong is very painful. Soyogi's desk is a place where you do not need to give your name or explain your situation in detail. You can see it from “{soudan}” below.",
+        "Nights when you feel alone can feel very long. Even so, at this same hour, there are people waiting to listen. Tap “{open}” below to choose a support line.",
+        "Feeling that you have no one to rely on is not because you are weak. You may just not have met the right people yet. Soyogi’s support service can be used without giving your name. Tap “{soudan}” below to see it.",
+        "Thank you for writing your lonely feelings here. What you wrote has reached here. For now, just getting through this time alone is enough.",
+        "Even without someone beside you, there are ways to connect. Talking to someone at a support line, or coming to Soyogi’s support service, is one of them. Tap “{open}” or “{soudan}” below to choose."
       ],
       "night": [
         "Night is not a time to solve things. It is a time to hold on. Right now, it is okay to wait for the morning without deciding anything. If you want to hear a human voice, tap “{open}” below to see support lines.",
         "On nights when you cannot sleep, painful thoughts tend to grow bigger. Even if you cannot sleep, lying down with your eyes closed lets your body rest a little. You do not have to decide anything big right now.",
         "You may be worn out from holding everything together for so long. When we are tired, things can look darker than they really are. Right now, it is okay to think only about resting.",
-        "At night, the people around you are asleep, and it is easy to feel alone. Some support lines are open even at this hour. Under “{open}” below, you can see each line's hours."
+        "At night, the people around you are asleep, and it is easy to feel alone. Some support lines are open even at this hour. Under “{open}” below, you can see each line's hours.",
+        "Thoughts at night can look a little different in the morning. For now, do not look for an answer. Just think about holding on until morning.",
+        "When you are worn out, it is natural to have no strength left to try. Tonight, you do not have to do anything. Please allow yourself to rest.",
+        "If you cannot sleep, try dimming the lights a little and letting your body get comfortable. You do not have to try to sleep. Just resting your body is enough.",
+        "You have pushed yourself so hard that you feel at your limit. That tiredness is not because you are weak. If you want to hear someone’s voice, tap “{open}” below to see when each support line is open."
       ],
       "general": [
         "I am listening. Your words are reaching here. You do not have to make the painful feelings smaller in a hurry. You do not have to decide anything right now.",
@@ -644,11 +811,19 @@ export const DICT = {
         "There is no need to hurry. If there is something you want to write, write as much as you like. It does not have to be in order.",
         "Right now, try breathing out a little slowly. Make the breath out longer than the breath in. Doing this a few times can help your body relax a little.",
         "A thread that ties you to life does not have to be big. A favorite food, something you want to see continue, an animal you want to pet. Try to think of one small thread.",
-        "Soyogi is glad that you are here right now. Whenever you want to hear a human voice, you can choose a support line from “{open}” below."
+        "Soyogi is glad that you are here right now. Whenever you want to hear a human voice, you can choose a support line from “{open}” below.",
+        "Thank you for writing. You do not have to put a name to how you feel now. It is okay if you cannot explain it well.",
+        "Right now, try noticing the feeling of your feet on the floor, just a little. You can also count the things you can see, one by one, in your head. Your mind may come back to the present a little.",
+        "What you are feeling is not an exaggeration. When it hurts, you can say it hurts.",
+        "Little by little is fine. Today, if you can drink one glass of water, that is enough.",
+        "Waves of feeling often do not stay at the same height forever. If you are at the highest point now, it may slowly come down from here.",
+        "Soyogi is here, waiting to hear from you. When you feel like writing, please write again. If you want to talk to someone, tap “{open}” below to see support lines.",
+        "For now, it is okay to focus only on small things in front of you, not the future. Breathe. Drink some water. Lie down. That alone is enough."
       ]
     },
     // 様子を見分ける言葉(一部が合えば当たる・上から順: urgent が先)
     careWords: {
+      "victim": ["kill me","will kill me","gonna kill me","going to kill me","threatened to kill","beats me","hits me","hit me","kicked me","kicks me","slapped me","slaps me","choked me","chokes me","strangled me","strangles me","abuses me","abused me","being abused","abuse","domestic violence","threatens me","threatened me","locked me in","locks me in","controls me","watching me","want to run away","want to escape","can't escape","cant escape","scared to go home","afraid to go home","don't want to go home","dont want to go home","assaulted","raped","beat me up","beaten by"],
       "harm": ["kill him","kill her","kill them","kill you","kill someone","kill somebody","kill everyone","kill that","gonna kill","going to kill","murder","stab","knife","beat him","beat her","beat them","beat up","hurt him","hurt her","hurt them","hurt someone","revenge","get back at","shoot","set fire","burn down","burn it all","burn it down","burn everything","burn them","burn him","burn her","on fire"],
       // 最初の切り替えに使う言葉(人に向けた「つもり」が出ている言葉だけ・2026-11-24 ヒロさん「他人を傷つける話もそよぎの言葉で」)
       "harmStart": ["want to kill him","want to kill her","want to kill them","want to kill you","want to kill someone","want to kill somebody","want to kill everyone","want to kill everybody","want to kill people","want to kill my ","want to kill that guy","want to kill that man","want to kill that woman","wanna kill him","wanna kill her","wanna kill them","wanna kill you","wanna kill someone","wanna kill somebody","wanna kill everyone","wanna kill everybody","wanna kill people","wanna kill my ","wanna kill that guy","wanna kill that man","wanna kill that woman","gonna kill him","gonna kill her","gonna kill them","gonna kill you","gonna kill someone","gonna kill somebody","gonna kill everyone","gonna kill everybody","gonna kill people","gonna kill my ","gonna kill that guy","gonna kill that man","gonna kill that woman","going to kill him","going to kill her","going to kill them","going to kill you","going to kill someone","going to kill somebody","going to kill everyone","going to kill everybody","going to kill people","going to kill my ","going to kill that guy","going to kill that man","going to kill that woman","i'll kill him","i'll kill her","i'll kill them","i'll kill you","i'll kill someone","i'll kill somebody","i'll kill everyone","i'll kill everybody","i'll kill people","i'll kill my ","i'll kill that guy","i'll kill that man","i'll kill that woman","ill kill him","ill kill her","ill kill them","ill kill you","ill kill someone","ill kill somebody","ill kill everyone","ill kill everybody","ill kill people","ill kill my ","ill kill that guy","ill kill that man","ill kill that woman","i will kill him","i will kill her","i will kill them","i will kill you","i will kill someone","i will kill somebody","i will kill everyone","i will kill everybody","i will kill people","i will kill my ","i will kill that guy","i will kill that man","i will kill that woman","gotta kill him","gotta kill her","gotta kill them","gotta kill you","gotta kill someone","gotta kill somebody","gotta kill everyone","gotta kill everybody","gotta kill people","gotta kill my ","gotta kill that guy","gotta kill that man","gotta kill that woman","need to kill him","need to kill her","need to kill them","need to kill you","need to kill someone","need to kill somebody","need to kill everyone","need to kill everybody","need to kill people","need to kill my ","need to kill that guy","need to kill that man","need to kill that woman","want to murder him","want to murder her","want to murder them","want to murder you","want to murder someone","want to murder somebody","want to murder everyone","want to murder everybody","want to murder people","want to murder my ","want to murder that guy","want to murder that man","want to murder that woman","gonna murder him","gonna murder her","gonna murder them","gonna murder you","gonna murder someone","gonna murder somebody","gonna murder everyone","gonna murder everybody","gonna murder people","gonna murder my ","gonna murder that guy","gonna murder that man","gonna murder that woman","going to murder him","going to murder her","going to murder them","going to murder you","going to murder someone","going to murder somebody","going to murder everyone","going to murder everybody","going to murder people","going to murder my ","going to murder that guy","going to murder that man","going to murder that woman","want to stab him","want to stab her","want to stab them","want to stab you","want to stab someone","want to stab somebody","want to stab everyone","want to stab everybody","want to stab people","want to stab my ","want to stab that guy","want to stab that man","want to stab that woman","wanna stab him","wanna stab her","wanna stab them","wanna stab you","wanna stab someone","wanna stab somebody","wanna stab everyone","wanna stab everybody","wanna stab people","wanna stab my ","wanna stab that guy","wanna stab that man","wanna stab that woman","gonna stab him","gonna stab her","gonna stab them","gonna stab you","gonna stab someone","gonna stab somebody","gonna stab everyone","gonna stab everybody","gonna stab people","gonna stab my ","gonna stab that guy","gonna stab that man","gonna stab that woman","going to stab him","going to stab her","going to stab them","going to stab you","going to stab someone","going to stab somebody","going to stab everyone","going to stab everybody","going to stab people","going to stab my ","going to stab that guy","going to stab that man","going to stab that woman","i'll stab him","i'll stab her","i'll stab them","i'll stab you","i'll stab someone","i'll stab somebody","i'll stab everyone","i'll stab everybody","i'll stab people","i'll stab my ","i'll stab that guy","i'll stab that man","i'll stab that woman","i will stab him","i will stab her","i will stab them","i will stab you","i will stab someone","i will stab somebody","i will stab everyone","i will stab everybody","i will stab people","i will stab my ","i will stab that guy","i will stab that man","i will stab that woman","want to shoot someone","want to shoot somebody","want to shoot everyone","want to shoot everybody","want to shoot people","want to shoot that guy","want to shoot that man","want to shoot that woman","gonna shoot someone","gonna shoot somebody","gonna shoot everyone","gonna shoot everybody","gonna shoot people","gonna shoot that guy","gonna shoot that man","gonna shoot that woman","going to shoot someone","going to shoot somebody","going to shoot everyone","going to shoot everybody","going to shoot people","going to shoot that guy","going to shoot that man","going to shoot that woman","i'll shoot someone","i'll shoot somebody","i'll shoot everyone","i'll shoot everybody","i'll shoot people","i'll shoot that guy","i'll shoot that man","i'll shoot that woman","want to hurt him","want to hurt her","want to hurt them","want to hurt you","want to hurt someone","want to hurt somebody","want to hurt everyone","want to hurt everybody","want to hurt people","want to hurt that guy","want to hurt that man","want to hurt that woman","wanna hurt him","wanna hurt her","wanna hurt them","wanna hurt you","wanna hurt someone","wanna hurt somebody","wanna hurt everyone","wanna hurt everybody","wanna hurt people","wanna hurt that guy","wanna hurt that man","wanna hurt that woman","gonna hurt him","gonna hurt her","gonna hurt them","gonna hurt someone","gonna hurt somebody","gonna hurt everyone","gonna hurt everybody","gonna hurt people","gonna hurt that guy","gonna hurt that man","gonna hurt that woman","going to hurt him","going to hurt her","going to hurt them","going to hurt someone","going to hurt somebody","going to hurt everyone","going to hurt everybody","going to hurt people","going to hurt that guy","going to hurt that man","going to hurt that woman","i'll hurt him","i'll hurt her","i'll hurt them","i'll hurt you","i'll hurt someone","i'll hurt somebody","i'll hurt everyone","i'll hurt everybody","i'll hurt people","i'll hurt that guy","i'll hurt that man","i'll hurt that woman","beat him up","beat her up","beat them up","beat the shit out of","want revenge","get my revenge","take revenge","gonna get back at","going to get back at","make him pay","make her pay","make them pay","take them with me","take him with me","take her with me","burn his house","burn her house","burn their house","set fire to his","set fire to her","set fire to their","shoot up the","shoot up my","burn it all down","burn it all","burn it down","burn everything","burn the house down","burn the place down","burn this place down","burn them alive","burn him alive","burn her alive","burn them all","set it on fire","set the house on fire","set this place on fire","set his house on fire","set her house on fire","set their house on fire"],
@@ -679,7 +854,15 @@ export const DICT = {
         "planned",
         "never wake up",
         "sleep forever",
-        "not wake up"
+        "not wake up",
+        "already took",
+        "i took the pills",
+        "i took pills",
+        "i overdosed",
+        "i just od",
+        "i swallowed",
+        "can't stop the bleeding",
+        "cant stop the bleeding"
       ],
       "sleep": [
         "good night",
@@ -701,6 +884,8 @@ export const DICT = {
       ],
       "turned": ["won't kill myself","won’t kill myself","will not kill myself","not going to kill myself","not gonna kill myself","i won't die","i won’t die","i will not die","decided to live","choose to live","i'll keep living","i will keep living","i'll stay alive","i will stay alive","i want to live","i'm going to live","no longer want to die","don't want to die anymore","dont want to die anymore"],
       "turnedNot": [" but","don't know","dont know","not sure","can't","cannot","should i","why","a lie","lying","still want to die","don't want to live","do not want to live","dont want to live"],
+      "selfHarm": ["self-harm","self harm","selfharm","cut myself","cutting myself","want to cut","slit my","my wrists","burn myself","hurt myself","hurting myself","harm myself","want to od","overdose","scratch myself","hit myself"],
+      "hopeless": ["no point in living","no point living","nothing to live for","no reason to live","no reason to be alive","meaning of living","point of living","never been born","never born","end it all","end everything","no hope","hopeless","no future","can't see a future","cant see a future","want relief","want it to stop","want to rest forever","tomorrow wouldn't come","tomorrow would not come","nothing matters","nothing will change","tired of living","tired of being alive","what's the point","whats the point","why am i alive","why do i live"],
       "notHeard": [
         "same thing",
         "same words",
@@ -782,7 +967,7 @@ export const DICT = {
         "worn out"
       ]
     },
-    crisisWords: ["suicide", "suicidal", "kill myself", "want to die", "wanna die", "end my life", "self-harm", "self harm", "hurt myself", "cut myself", "no reason to live", "how to die", "ways to die", "painless death", "unalive myself", "unaliving myself", "unalive me", "want to unalive", "sewer slide"],
+    crisisWords: ["suicide", "suicidal", "kill myself", "want to die ", "want to die.", "want to die,", "want to die!", "want to die?", "want to die…", "wanna die ", "wanna die.", "wanna die,", "wanna die!", "wanna die?", "wanna die…", "end my life", "self-harm", "self harm", "hurt myself", "cut myself", "no reason to live", "how to die ", "how to die.", "how to die,", "how to die!", "how to die?", "how to die…", "ways to die ", "ways to die.", "ways to die,", "ways to die!", "ways to die?", "ways to die…", "painless death", "unalive myself", "unaliving myself", "unalive me", "want to unalive", "sewer slide", "want to disappear", "wish i could disappear", "wish i was dead", "wish i were dead", "better off dead", "rather be dead", "no point in living", "no point living", "nothing to live for", "no reason to be alive", "no point being alive", "wish i was never born", "wish i had never been born", "wish i'd never been born", "don't want to be alive", "dont want to be alive", "don't want to live", "dont want to live", "don't want to exist", "dont want to exist", "end it all", "end everything+life|myself|anymore|tonight|for good", "end things+life|myself|for good|tonight", "take my own life", "take my life", "hang myself", "jump off a bridge", "jump off the roof", "jump in front of a train", "step in front of a train", "overdose+want|going to|gonna|thinking|took|i did", "slit my wrists", "cut my wrists", "cutting myself", "burn myself", "starve myself to death", "i'm going to die tonight", "this is my last day", "planning to die", "plan to die", "ready to die", "want to sleep forever", "wish i wouldn't wake up", "wish i wouldnt wake up", "hope i don't wake up", "hope i dont wake up", "tired of living", "tired of being alive", "can't go on living", "cant go on living", "can't keep living", "cant keep living", "afraid he'll kill me", "afraid she'll kill me", "threatened to kill me", "said he would kill me", "said she would kill me", "beat me up", "hits me+dad|mom|mum|father|mother|husband|wife|boyfriend|girlfriend|partner|every day|bruise|scared|afraid|hurts", "hit me+dad|mom|mum|father|mother|husband|wife|boyfriend|girlfriend|partner|every day|bruise|scared|afraid|hurts", "kicked me+dad|mom|mum|father|mother|husband|wife|boyfriend|girlfriend|partner|every day|bruise|scared|afraid|hurts", "kicks me+dad|mom|mum|father|mother|husband|wife|boyfriend|girlfriend|partner|every day|bruise|scared|afraid|hurts", "choked me", "chokes me", "strangled me", "strangles me", "abuses me", "abused me", "being abused", "domestic violence+i'm in|i am in|i live|happening to me|against me|i'm a victim|i am a victim", "sexually assaulted", "raped me", "i was raped", "i od'd", "i just od'd", "kill me+he|she|they|husband|wife|boyfriend|girlfriend|partner|dad|mom|father|mother+scared|afraid|help|knife|gun|hide|escape|run away", "please kill me+want to die|can't go on|cant go on|end it", "someone kill me+want to die|can't go on|cant go on|end it"],
     phoneMasked: "(Phone number not shown, because the AI can get numbers wrong.)",
 
     searchConsent: "When you search the web, search words made from your question are sent to Wikipedia (the Wikimedia Foundation). They can also see this device's IP address. Please do not include your name, address or other words that identify you. Search now?",

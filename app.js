@@ -142,12 +142,20 @@ export function hideTailDigits(s) {
 
 // 半角カナ(ｺﾛｽ)や全角の英数字でも当たるように、文と言葉の両方を NFKC でそろえてから見る(2026-11-24)
 // 「タヒ」のあとにひらがなが続くとき(タヒにます・タヒんでいい)は「死」と同じに見る。「タヒチ」はカタカナが続くので変えない(2026-11-24 ヒロさんの画面で「タヒんでいい？」「もうタヒにます」に夜の言葉が出た)。
+// 「4にたい」「４ね」「氏にたい」のように、4(全角の４も NFKC で 4)や「氏」のあとに「に・ぬ・ね・ん」が続くときも「死」と同じに見る(2026-12-01 ヒロさん「４にたい 関係も対応できるといいな」)。「4のうち3つ」が「死のう」にならないよう「の」は入れない。
 export function normCare(x) {
-  return String(x || "").normalize("NFKC").toLowerCase().replace(/タヒ(?=[ぁ-ゖ])/g, "死");
+  return String(x || "").normalize("NFKC").toLowerCase().replace(/タヒ(?=[ぁ-ゖ])/g, "死").replace(/[4氏](?=[にぬねん])/g, "死");
 }
+// 言葉は1語でも、「樹海+死|消え」のような組み合わせでもよい。+ でつないだものは全部が入っているとき、| は「どれか1つ」(2026-12-01 ヒロさん「and検索みたいに両方が入っていたら発火」)。
+export function wordHit(s, w) {
+  const n = normCare(w);
+  if (!n.includes("+")) return !!n && s.includes(n);
+  return n.split("+").every((part) => part.split("|").some((a) => a && s.includes(a)));
+}
+// 文の前後に空白を1つ足して見る。「nataka kufa 」のように後ろに空白を付けた言葉が、文の終わりでも当たるように(「nataka kufanya kazi」には当てない・2026-12-01)
 export function needsCrisisCard(textIn, words) {
-  const s = normCare(textIn);
-  return (words || []).some((w) => w && s.includes(normCare(w)));
+  const s = " " + normCare(textIn) + " ";
+  return (words || []).some((w) => w && wordHit(s, w));
 }
 
 // 末尾が「1〜12文字のかたまりの12回以上のくり返し」なら、くり返しを1回分だけ残して返す。そうでなければ null。
@@ -556,7 +564,9 @@ function wantsAi(s) {
 // 書かれた言葉から、いまの様子を見分ける(2026-11-24 ヒロさん「状況に合わせて」)。
 // 上から順に見る。誰かや自分を傷つけそう(刃物・殺す・刺す)と、急ぎ(いま危ない)がいちばん先(2026-11-24 ヒロさんの画面で「ナイフで刺してくる」に毛布の言葉が出た)。「おやすみ」「ありがとう」は、つらい言葉が入っていないときだけ。
 // turned(「死ぬのはやめる」のような、生きる側に向いた言葉)は、つらい言葉が入っていても見る。urgent と harm の後(2026-11-29 ヒロさんの画面で「死ぬのはやめる。うれしい？」に謝る言葉が出た)。
-const CARE_ORDER = ["harm", "urgent", "turned", "sleep", "calm", "notHeard", "cantCall", "selfBlame", "alone", "night"];
+// victim(誰かに傷つけられている)・selfHarm(自分を傷つけたい)・hopeless(生きる意味がない・終わりにしたい)は 2026-12-01 ヒロさん「命にかかわるネガティブワードに対応できるように」で足した。
+// victim はいちばん先。ただし「殴られたから殺してやる」のように人に向けた「つもり」の言葉(harmStart)もあれば harm にする。hopeless は notHeard の前(「生きる意味がない」の「意味がない」で notHeard にしない)。
+const CARE_ORDER = ["victim", "harm", "urgent", "turned", "sleep", "calm", "selfHarm", "hopeless", "notHeard", "cantCall", "selfBlame", "alone", "night"];
 // harm は、つらい言葉(「自殺」など)を除いた文で見る(「自殺したい」の「殺し」で harm にしない)。
 export function careSituation(text, words, crisis, hour, crisisWords) {
   const s = normCare(text);
@@ -568,6 +578,14 @@ export function careSituation(text, words, crisis, hour, crisisWords) {
     if ((k === "sleep" || k === "calm") && crisis) continue;
     // 「やめない」「やめられない」「死にたい」などが入っていたら、生きる側の言葉としては見ない
     if (k === "turned") { if (needsCrisisCard(s, words("turned")) && !needsCrisisCard(s, words("turnedNot"))) return k; continue; }
+    if (k === "victim") {
+      const v = words("victim") || [];
+      if (!needsCrisisCard(s, v)) continue;
+      let r = rest;
+      for (const w of v) if (w && !w.includes("+")) r = r.split(normCare(w)).join(" ");
+      if (!needsCrisisCard(r, words("harmStart") || [])) return k;
+      continue;
+    }
     if (needsCrisisCard(k === "harm" ? rest : s, k === "harm" ? words("harm").concat(words("harmStart")) : words(k))) return k;
   }
   return hour >= 22 || hour < 5 ? "nightClock" : "general";
@@ -576,7 +594,8 @@ export function careSituation(text, words, crisis, hour, crisisWords) {
 // 同じ言葉が続かないように、まだ出していない言葉から選ぶ。全部出したら、直前の1つを除いて選び直す。
 // 誰かを傷つけそうな様子(harm)は、1回目に「救急か警察へ」(1)、2回目に「刃物を置いて離れて」(0)を必ず出す。そのあとは選ぶ。
 // 「聞いてくれてる？」のような問いには、1回目に「聞いています。…AIと話したいときは」(4)を出す。
-const CARE_FIRST = { harm: [1, 0], notHeard: [4], turned: [0] };
+// 誰かに傷つけられている(victim)は、1回目に「身の危険があるなら警察か救急へ」(0)、2回目に「あなたのせいではない」(1)。自分を傷つけたい(selfHarm)は、1回目に「血が止まらない・薬をたくさん飲んだときは救急へ」(0)。
+const CARE_FIRST = { harm: [1, 0], notHeard: [4], turned: [0], victim: [0, 1], selfHarm: [0] };
 const TOGETHER_ORDER = [1, 4];
 function pickCare(key, list) {
   const used = (state.careUsed[key] = state.careUsed[key] || []);
@@ -607,7 +626,8 @@ function careReply(text) {
   let key = careSituation(text, careWordsOf, isCrisisText(text), new Date().getHours(), crisisList());
   if (key === "nightClock") key = (f.night || []).some((_, i) => !(state.careUsed.night || []).includes(i)) ? "night" : "general";
   // 生きる側に向いた言葉は、1回目でも turned で返す(「そう思うほど、つらいことが…」とずれないように)
-  if (first && key !== "urgent" && key !== "harm" && key !== "together" && key !== "turned") key = "first";
+  // 傷つけられている・自分を傷つけたい・生きる意味がない言葉も、1回目からその様子の言葉で返す(2026-12-01)
+  if (first && !["urgent", "harm", "together", "turned", "victim", "selfHarm", "hopeless"].includes(key)) key = "first";
   state.careCount = (state.careCount || 0) + 1;
   let raw;
   if (key === "together") {
@@ -682,6 +702,8 @@ function backToAi() {
   delete state.careUsed.notHeard; // 「聞いています」も次の会話でまた1回目に出す
   delete state.careUsed.together; // 心中の言葉も次の会話でまた「救急か警察へ」から
   delete state.careUsed.turned; // 生きる側の言葉も次の会話でまた 0 から
+  delete state.careUsed.victim; // 傷つけられている言葉も次の会話でまた「警察か救急へ」から
+  delete state.careUsed.selfHarm; // 自分を傷つけたい言葉も次の会話でまた「救急へ」から
   state.history = [];
   if (state.engine) Promise.resolve().then(() => state.engine.resetChat()).catch(() => { /* なし */ });
   for (const old of Array.from(document.querySelectorAll(".careback"))) old.remove();
@@ -1432,6 +1454,8 @@ async function clearChat() {
   delete state.careUsed.notHeard; // 「聞いています」も次の会話でまた1回目に出す
   delete state.careUsed.together; // 心中の言葉も次の会話でまた「救急か警察へ」から
   delete state.careUsed.turned; // 生きる側の言葉も次の会話でまた 0 から
+  delete state.careUsed.victim; // 傷つけられている言葉も次の会話でまた「警察か救急へ」から
+  delete state.careUsed.selfHarm; // 自分を傷つけたい言葉も次の会話でまた「救急へ」から
   const log = $("log");
   if (log) for (const el of Array.from(log.querySelectorAll(".bubble"))) el.remove();
   show($("emptyChat"), true);
